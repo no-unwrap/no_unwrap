@@ -19,7 +19,8 @@ are verified rather than tested. This archive is the lifelong record of getting 
 
 ## Themes
 
-All of these are never-ending.
+All of these are never-ending. This is the endless pursuit of mastery, and the joy of the
+craft.
 
 - **Mathematics, from ground zero up.** Starting over at Serge Lang's *Basic Mathematics*:
   arithmetic, algebra, geometry and trigonometry, rebuilt with full proofs. Then calculus,
