@@ -4,14 +4,16 @@
 
 No shortcuts. No one-week mastery hacks. No panics.
 
-Technical skills atrophy when you live in high-level abstractions. It is common in a PhD: in
-computer science, physics, mathematics and the rest of STEM, years of narrow specialization
-let the fundamentals fade, and most people keep quiet about it. Rebuilding them from first
-principles takes years of slow, unglamorous work. It also takes discipline, time management,
-sleep and diet, and for me lifting weights and indoor rowing. This repo and the
-[@no_unwrap](https://www.youtube.com/@no_unwrap) YouTube channel are an unscripted record of
-that time sink as it actually happens. My research and publications are on
-[my website](https://no-unwrap.github.io).
+Technical skills atrophy when you live in high-level abstractions, and a PhD is a fine way
+to live there. It makes you very good at one narrow thing while everything around it quietly
+rusts. This happens all over STEM. Hand a fourth-year student in computer science, physics
+or mathematics a first-year problem set and watch. Almost nobody says so out loud.
+
+Getting it back from first principles takes years of slow, unglamorous work. It also takes
+sleep, diet, discipline and a schedule that holds, and for me a barbell and a rowing
+machine. This repo and the [@no_unwrap](https://www.youtube.com/@no_unwrap) YouTube channel
+are an unscripted record of that time sink as it actually happens. My research and
+publications are on [my website](https://no-unwrap.github.io).
 
 ## Mission
 
@@ -25,45 +27,56 @@ you are starting over on fundamentals too, put it on while you study or train.
 
 ## Themes
 
-All of these are never-ending. This is the endless pursuit of mastery, and the joy of the
-craft.
+None of these can be finished. You only get better at them, and I like that about them.
+This is the endless pursuit of mastery, and the joy of the craft.
 
-- **Mathematics, from ground zero up.** Starting over at Serge Lang's *Basic Mathematics*:
-  arithmetic, algebra, geometry and trigonometry, rebuilt with full proofs. Then calculus,
-  linear algebra, probability, information theory, order and lattice theory, graph theory,
-  computability and complexity, and control theory.
-- **Physics and astronomy.** Starting over at mechanics and working up to relativity, with
-  astronomy and the physics of space along the way.
-- **Systems and GPU compute.** Rust, Zig, C, C++ and Ada: ownership, type-level invariants,
-  allocator discipline, concurrency and explicit error handling. CUDA, Vulkan and GLSL.
-- **Security and low-level exploitation.** x86-64 and ARM64 assembly: how memory-safety bugs
-  turn into exploits, and how to design code that rules them out by construction.
-- **Functional programming and formal verification.** Haskell, Scala, Elixir and Nix for
+- **Mathematics, from ground zero up.** Starting over at Serge Lang's *Basic Mathematics*,
+  fractions included: arithmetic, algebra, geometry and trigonometry, rebuilt with full
+  proofs. Then calculus, linear algebra, probability, information theory, order and lattice
+  theory, graph theory, computability and complexity, and control theory.
+- **Physics and astronomy.** Back to a block sliding down an inclined plane. Mechanics
+  first, the way Newton did it and then the way Lagrange and Hamilton redid it, then fields
+  and light, and only then relativity. Astronomy runs alongside, from how an orbit works out
+  to stars, galaxies and the universe at large.
+- **Systems and GPU compute.** The languages where the machine is still visible: Rust, Zig,
+  C, C++ and Ada. Ownership, type-level invariants, allocator discipline, concurrency and
+  explicit error handling. On the GPU, CUDA, Vulkan and GLSL.
+- **Security and low-level exploitation.** Reading what the compiler actually emitted.
+  x86-64 and ARM64 assembly, how memory-safety bugs turn into exploits, and how to design
+  code that rules them out by construction.
+- **Functional programming and formal verification.** The point where a program stops being
+  something you run and becomes something you can prove. Haskell, Scala, Elixir and Nix for
   effect tracking, algebraic data types and totality checking. Lean 4, Verus and TLA+.
   Hoare, separation, linear and temporal logic, operational semantics and abstract
   interpretation.
-- **High-assurance software.** Static analysis, model checking, deductive verification,
-  fuzzing, sanitizers, and property-based and mutation testing.
-- **Research and tooling.** Computer vision, machine learning and deep learning, AR/XR and
-  failure-mode benchmarking. LeetCode and interview practice. NixOS, Neovim, Doom Emacs and
-  Org-roam.
-- **Entrepreneurship.** Learning how to build a company and a brand from the ground up.
-- **Discipline and training.** Time management, sleep, diet, lifting weights and indoor rowing
-  on a Concept2. The rest of the list depends on them.
+- **High-assurance software.** Every way I can find to catch a bug before it reaches a
+  person: static analysis, model checking, deductive verification, fuzzing, sanitizers, and
+  property-based and mutation testing.
+- **Research and tooling.** Computer vision, machine learning and deep learning, AR/XR, and
+  benchmarking the ways models fail. LeetCode and interview practice, because a whiteboard
+  is its own skill. NixOS, Neovim, Doom Emacs and Org-roam, because the tools should get out
+  of the way.
+- **Entrepreneurship.** Building a company and a brand from nothing, learned the same way as
+  everything else here: slowly, and by doing it.
+- **Discipline and training.** Sleep, diet and time management, because nothing above
+  survives without them. Lifting weights, and long steady rows on a Concept2 erg. The erg
+  does not care how the proof went.
 
 ## Format
 
 Each session has three parts: a short primer on the rower or the gym floor that sets up the
 problem, a long block of deep work on mathematics or systems code, and an honest debrief.
-Nothing is scripted, and the slow parts stay in.
+Nothing is scripted and nothing slow is cut. If a proof takes forty minutes to not work, you
+get the forty minutes.
 
 ## Season One - PhD Recomp
 
-Stripping away the atrophy and rebuilding my mathematics and low-level systems foundation
-from scratch, ahead of my dissertation defense in computer science. I treat it like
-training: volume, progressive overload, and the ugly reps where a proof doesn't click. The
-first episode goes up in early 2027. After the defense the log continues: new problems, same
-rules.
+Recomp is a lifting word: lose the fat and build the muscle at the same time. Here it means
+stripping away the atrophy and rebuilding my mathematics and low-level systems foundation
+while the PhD keeps moving, ahead of my dissertation defense in computer science. I treat it
+like training: volume, progressive overload, and the ugly reps where a proof doesn't click.
+The first episode goes up in early 2027. After the defense the log continues: new problems,
+same rules.
 
 ## Links
 
