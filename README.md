@@ -15,5 +15,6 @@ What it covers:
 - Safety-critical software
 - Neovim and Emacs
 - Research
+- LeetCode and interview practice
 
 The list will grow.
