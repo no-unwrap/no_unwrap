@@ -1,5 +1,7 @@
 # @no_unwrap
 
+⚙️ Safety Critical • No Unwrap ⚙️
+
 No shortcuts. No one-week mastery hacks. No panics.
 
 Technical skills atrophy when you live in high-level abstractions. It is common in a PhD: in
@@ -72,5 +74,3 @@ rules.
 - [Google Scholar](https://scholar.google.com/citations?hl=en&user=BypC2fgAAAAJ)
 - [ORCID](https://orcid.org/0009-0008-0562-859X)
 - [Email](mailto:no.unwrap@gmail.com)
-
-⚙️ Safety Critical • No Unwrap ⚙️
