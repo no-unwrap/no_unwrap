@@ -5,9 +5,10 @@ Computer vision researcher and aspiring cert-grade systems + security engineer.
 No shortcuts. No one-week mastery hacks. No panics.
 
 Technical skills atrophy when you live in high-level abstractions, and rebuilding them from
-first principles takes years of slow, unglamorous work. This repo and the @no_unwrap video
-log are an unscripted record of that time sink as it actually happens. My research and
-publications are on [my website](https://no-unwrap.github.io).
+first principles takes years of slow, unglamorous work. It also takes discipline, time
+management and sleep, and for me lifting weights and rowing. This repo and the @no_unwrap
+video log are an unscripted record of that time sink as it actually happens. My research
+and publications are on [my website](https://no-unwrap.github.io).
 
 ## Mission
 
@@ -35,6 +36,8 @@ are verified rather than tested. This archive is the lifelong record of getting 
 - **Research and tooling.** Computer vision, machine learning and deep learning, AR/XR and
   failure-mode benchmarking. LeetCode and interview practice. NixOS, Neovim, Doom Emacs and
   Org-roam.
+- **Discipline and training.** Time management, sleep, lifting weights and rowing. The rest
+  of the list depends on them.
 
 ## Season One - PhD Recomp
 
