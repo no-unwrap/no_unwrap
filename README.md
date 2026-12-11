@@ -37,11 +37,10 @@ This is the endless pursuit of mastery, and the joy of the craft.
   fractions included: arithmetic, algebra, geometry and trigonometry, rebuilt with full
   proofs. Then calculus, linear algebra, probability, information theory, order and lattice
   theory, graph theory, computability and complexity, control theory, and so on.
-- **Physics and astronomy, from the inclined plane to the event horizon.** Starting over at
-  Newton's laws, free-body diagrams included: kinematics, forces, energy and momentum,
-  rebuilt with full derivations. Then Lagrangian and Hamiltonian mechanics,
-  electromagnetism, thermodynamics, special and general relativity, orbital mechanics,
-  astrophysics, cosmology, and so on.
+- **Physics and astronomy.** Starting over at Newton's laws, free-body diagrams included:
+  kinematics, forces, energy and momentum, rebuilt with full derivations. Then Lagrangian
+  and Hamiltonian mechanics, electromagnetism, thermodynamics, special and general
+  relativity, orbital mechanics, astrophysics, cosmology, and so on.
 - **Systems and GPU compute.** The languages where the machine is still visible: Rust, Zig,
   C, C++ and Ada. Ownership, type-level invariants, allocator discipline, concurrency and
   explicit error handling. On the GPU, CUDA, Vulkan and GLSL.
