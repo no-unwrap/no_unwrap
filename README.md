@@ -40,4 +40,14 @@ Stripping away the atrophy and rebuilding my mathematics and low-level systems f
 from scratch, ahead of my dissertation defense in computer science. After the defense the
 log continues: new problems, same rules.
 
+## Links
+
+- YouTube: [youtube.com/@no_unwrap](https://www.youtube.com/@no_unwrap)
+- Website: [no-unwrap.github.io](https://no-unwrap.github.io)
+- GitHub: [github.com/no-unwrap](https://github.com/no-unwrap)
+- Substack: [substack.com/@nounwrap](https://substack.com/@nounwrap)
+- Instagram: [instagram.com/no.unwrap](https://www.instagram.com/no.unwrap)
+- LinkedIn: [linkedin.com/in/no-unwrap](https://www.linkedin.com/in/no-unwrap)
+- Google Scholar: [scholar.google.com](https://scholar.google.com/citations?hl=en&user=BypC2fgAAAAJ)
+
 Safety-critical. No unwrap.
