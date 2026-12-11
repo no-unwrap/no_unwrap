@@ -1,5 +1,7 @@
 # @no_unwrap
 
+Computer vision researcher and aspiring cert-grade systems + security engineer.
+
 No shortcuts. No one-week mastery hacks. No panics.
 
 Technical skills atrophy when you live in high-level abstractions, and rebuilding them from
@@ -50,4 +52,4 @@ log continues: new problems, same rules.
 - [LinkedIn](https://www.linkedin.com/in/no-unwrap)
 - [Google Scholar](https://scholar.google.com/citations?hl=en&user=BypC2fgAAAAJ)
 
-Safety-critical. No unwrap.
+⚙️ Safety Critical • No Unwrap ⚙️
