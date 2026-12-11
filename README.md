@@ -69,7 +69,7 @@ The videos are long because the days are. Most days run in the same order: wake 
 to 30 kilometers, lift weights, then study. The camera follows that order with very little
 cut. Nothing is scripted. If a proof fails for forty minutes, the forty minutes stay in.
 
-## Season One - PhD Recomp
+## Season One — PhD Recomp
 
 Recomp is borrowed from training, where it means losing fat and building muscle at the same
 time. Here it means stripping away the atrophy and rebuilding my mathematics and low-level
