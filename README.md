@@ -36,7 +36,7 @@ are verified rather than tested. This archive is the lifelong record of getting 
   failure-mode benchmarking. LeetCode and interview practice. NixOS, Neovim, Doom Emacs and
   Org-roam.
 
-## Current arc: PhD Recomp (season 1)
+## Season One - PhD Recomp
 
 Stripping away the atrophy and rebuilding my mathematics and low-level systems foundation
 from scratch, ahead of my dissertation defense in computer science. After the defense the
