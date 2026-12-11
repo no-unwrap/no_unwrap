@@ -36,8 +36,8 @@ are verified rather than tested. This archive is the lifelong record of getting 
 - **Research and tooling.** Computer vision, machine learning and deep learning, AR/XR and
   failure-mode benchmarking. LeetCode and interview practice. NixOS, Neovim, Doom Emacs and
   Org-roam.
-- **Discipline and training.** Time management, sleep, lifting weights and indoor rowing.
-  The rest of the list depends on them.
+- **Discipline and training.** Time management, sleep, lifting weights and indoor rowing on a
+  Concept2. The rest of the list depends on them.
 
 ## Season One - PhD Recomp
 
