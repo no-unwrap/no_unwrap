@@ -2,11 +2,13 @@
 
 No shortcuts. No one-week mastery hacks. No panics.
 
-Technical skills atrophy when you live in high-level abstractions, and rebuilding them from
-first principles takes years of slow, unglamorous work. It also takes discipline, time
-management, sleep and diet, and for me lifting weights and indoor rowing. This repo and the
-@no_unwrap video log are an unscripted record of that time sink as it actually happens. My
-research and publications are on [my website](https://no-unwrap.github.io).
+Technical skills atrophy when you live in high-level abstractions. It is common in a PhD: in
+computer science, physics, mathematics and the rest of STEM, years of narrow specialization
+let the fundamentals fade, and most people keep quiet about it. Rebuilding them from first
+principles takes years of slow, unglamorous work. It also takes discipline, time management,
+sleep and diet, and for me lifting weights and indoor rowing. This repo and the @no_unwrap
+video log are an unscripted record of that time sink as it actually happens. My research and
+publications are on [my website](https://no-unwrap.github.io).
 
 ## Mission
 
