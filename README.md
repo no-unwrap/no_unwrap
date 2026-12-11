@@ -66,10 +66,9 @@ This is the endless pursuit of mastery, and the joy of the craft.
 
 ## Format
 
-Each session has three parts: a short primer on the rower or the gym floor that sets up the
-problem, a long block of deep work on mathematics or systems code, and an honest debrief.
-Nothing is scripted and nothing slow is cut. If a proof fails for forty minutes, the forty
-minutes stay in.
+The videos are long because the days are. Most days run in the same order: wake up, row 15
+to 30 kilometers, lift weights, then study. The camera follows that order with very little
+cut. Nothing is scripted. If a proof fails for forty minutes, the forty minutes stay in.
 
 ## Season One - PhD Recomp
 
