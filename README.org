@@ -83,14 +83,13 @@ Starts after the defense. Where it happens is still open.
 
 ** Links
 
-- [[https://www.youtube.com/@no_unwrap][YouTube]]
-- [[https://no-unwrap.github.io][Website]]
-- [[https://github.com/no-unwrap][GitHub]]
-- [[https://substack.com/@nounwrap][Substack]]
-- [[https://www.instagram.com/no_unwrap][Instagram]]
-- [[https://www.linkedin.com/in/no-unwrap][LinkedIn]]
-- [[https://scholar.google.com/citations?hl=en&user=BypC2fgAAAAJ][Google Scholar]]
-- [[https://orcid.org/0009-0008-0562-859X][ORCID]]
-- [[mailto:no.unwrap@gmail.com][Email]]
+[[https://www.youtube.com/@no_unwrap][YouTube]] •
+[[https://no-unwrap.github.io][Website]] •
+[[https://substack.com/@nounwrap][Substack]] •
+[[https://www.instagram.com/no_unwrap][Instagram]] •
+[[https://www.linkedin.com/in/no-unwrap][LinkedIn]] •
+[[https://scholar.google.com/citations?hl=en&user=BypC2fgAAAAJ][Google Scholar]] •
+[[https://orcid.org/0009-0008-0562-859X][ORCID]] •
+[[mailto:no.unwrap@gmail.com][Email]]
 
 ⚙️ Safety Critical • No Unwrap ⚙️
