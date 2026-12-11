@@ -76,12 +76,11 @@ Recomp is borrowed from training, where it means losing fat and building muscle 
 time. Here it means stripping away the atrophy and rebuilding my mathematics and low-level
 systems foundation while the PhD keeps moving, ahead of my dissertation defense in computer
 science. I approach it the same way: steady volume, gradual increases in difficulty, and the
-failed attempts left in. The first episode goes up in early 2027.
+failed attempts left in.
 
 ## Season Two
 
-Starts after the defense. Where it happens is still open, but the log continues either way:
-new problems, same rules.
+Starts after the defense. Where it happens is still open.
 
 ## Links
 
