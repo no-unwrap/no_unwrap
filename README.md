@@ -1,4 +1,19 @@
 # no_unwrap
 
-A first-principles video log of engineering, mathematics and training.
-Real work, in real time.
+An unscripted video log of learning hard technical things from first principles.
+
+Skills atrophy when they go unused, and getting them back takes years of slow work. This is a
+record of that work as it happens: relearning what has faded and learning what is new, at the
+speed it actually goes.
+
+What it covers:
+
+- Rust
+- Vulkan
+- CUDA
+- Machine learning and deep learning
+- Safety-critical software
+- Neovim and Emacs
+- Research
+
+The list will grow.
