@@ -5,7 +5,7 @@ No shortcuts. No one-week mastery hacks. No panics.
 Technical skills atrophy when you live in high-level abstractions, and rebuilding them from
 first principles takes years of slow, unglamorous work. This repo and the @no_unwrap video
 log are an unscripted record of that time sink as it actually happens. My research and
-publications are at [no-unwrap.github.io](https://no-unwrap.github.io).
+publications are on [my website](https://no-unwrap.github.io).
 
 ## The mission
 
@@ -42,12 +42,12 @@ log continues: new problems, same rules.
 
 ## Links
 
-- YouTube: [youtube.com/@no_unwrap](https://www.youtube.com/@no_unwrap)
-- Website: [no-unwrap.github.io](https://no-unwrap.github.io)
-- GitHub: [github.com/no-unwrap](https://github.com/no-unwrap)
-- Substack: [substack.com/@nounwrap](https://substack.com/@nounwrap)
-- Instagram: [instagram.com/no.unwrap](https://www.instagram.com/no.unwrap)
-- LinkedIn: [linkedin.com/in/no-unwrap](https://www.linkedin.com/in/no-unwrap)
-- Google Scholar: [scholar.google.com](https://scholar.google.com/citations?hl=en&user=BypC2fgAAAAJ)
+- [YouTube](https://www.youtube.com/@no_unwrap)
+- [Website](https://no-unwrap.github.io)
+- [GitHub](https://github.com/no-unwrap)
+- [Substack](https://substack.com/@nounwrap)
+- [Instagram](https://www.instagram.com/no.unwrap)
+- [LinkedIn](https://www.linkedin.com/in/no-unwrap)
+- [Google Scholar](https://scholar.google.com/citations?hl=en&user=BypC2fgAAAAJ)
 
 Safety-critical. No unwrap.
