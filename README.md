@@ -30,9 +30,8 @@ you are starting over on fundamentals too, put it on while you study or train.
 None of these can be finished. You only get better at them, and I like that about them.
 This is the endless pursuit of mastery, and the joy of the craft.
 
-- **Discipline and Training.** Sleep, diet and time management first, because the rest of
-  the list depends on them. Then weightlifting and indoor rowing on a Concept2, which keep
-  the long hours sustainable.
+- **Discipline and Training.** Sleep, diet, and a schedule that holds, anchored by
+  weightlifting and steady-state Concept2 rowing. The rest of the list depends on them.
 - **Mathematics.** Starting over at Serge Lang's *Basic Mathematics*, fractions included:
   arithmetic, algebra, geometry and trigonometry, rebuilt with full proofs. Then calculus,
   linear algebra, probability, information theory, order and lattice theory, graph theory,
