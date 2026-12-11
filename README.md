@@ -1,17 +1,43 @@
 # @no_unwrap
 
-An unscripted video log of learning hard technical things from first principles.
+No shortcuts. No one-week mastery hacks. No panics.
 
-I am a computer vision researcher working toward a PhD in computer science, and alongside
-that I am learning to build safety-critical systems. Skills atrophy when they go unused, and
-some of mine have. Getting them back, and adding the ones I never had, takes years of slow
-work. This is a record of that work as it happens, at the speed it actually goes.
+Technical skills atrophy when you live in high-level abstractions, and rebuilding them from
+first principles takes years of slow, unglamorous work. This repo and the @no_unwrap video
+log are an unscripted record of that time sink as it actually happens. My research and
+publications are at [no-unwrap.github.io](https://no-unwrap.github.io).
 
-Most of it is mathematics and systems programming. The mathematics is the long part: logic,
-type theory, order and lattice theory, probability, and whatever else formal methods turn
-out to need, done with rigor. The systems work is Rust down to unsafe code and memory
-models, Vulkan and CUDA, and the verification and testing that safety-critical software
-asks for. Around that sit machine learning and deep learning, my research, Neovim and
-Emacs, and LeetCode and interview practice.
+## The mission
 
-The first stretch runs up to my dissertation defense.
+Learned components are entering safety-critical systems. The models, the low-level systems
+they run on, and the assurance that they work correctly are usually held by different
+people. I want to be an engineer who can be trusted with all three, building systems that
+are verified rather than tested. This archive is the lifelong record of getting there.
+
+## The stack and the grind
+
+- **Mathematics, from ground zero up.** Starting over at Serge Lang's *Basic Mathematics*:
+  arithmetic, algebra, geometry and trigonometry, rebuilt with full proofs. Then calculus,
+  linear algebra, probability, information theory, order and lattice theory, graph theory,
+  computability and complexity, and control theory. This one never ends.
+- **Systems and GPU compute.** Rust, Zig, C, C++ and Ada: ownership, type-level invariants,
+  allocator discipline, concurrency and explicit error handling. CUDA, Vulkan and GLSL.
+- **Security and low-level exploitation.** x86-64 and ARM64 assembly: how memory-safety bugs
+  turn into exploits, and how to design code that rules them out by construction.
+- **Functional programming and formal verification.** Haskell, Scala, Elixir and Nix for
+  effect tracking, algebraic data types and totality checking. Lean 4, Verus and TLA+.
+  Hoare, separation, linear and temporal logic, operational semantics and abstract
+  interpretation.
+- **High-assurance software.** Static analysis, model checking, deductive verification,
+  fuzzing, sanitizers, and property-based and mutation testing.
+- **Research and tooling.** Computer vision, machine learning and deep learning, AR/XR and
+  failure-mode benchmarking. LeetCode and interview practice. NixOS, Neovim, Doom Emacs and
+  Org-roam.
+
+## Current arc: PhD Recomp (season 1)
+
+Stripping away the atrophy and rebuilding my mathematics and low-level systems foundation
+from scratch, ahead of my dissertation defense in computer science. After the defense the
+log continues: new problems, same rules.
+
+Safety-critical. No unwrap.
