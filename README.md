@@ -22,7 +22,6 @@ Learned components are entering safety-critical systems. The models, the low-lev
 they run on, and the assurance that they work correctly are usually held by different
 people. I want to be an engineer who can be trusted with all three, building systems that
 are verified rather than tested. This archive is the lifelong record of getting there.
-
 Tutorials compress forty frustrating hours into twelve minutes. This keeps the hours in. If
 you are starting over on fundamentals too, put it on while you study or train.
 
