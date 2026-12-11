@@ -44,6 +44,8 @@ This is the endless pursuit of mastery, and the joy of the craft.
 - **Systems and GPU Compute.** The languages where the machine is still visible: Rust, Zig,
   C, C++ and Ada. Ownership, type-level invariants, allocator discipline, concurrency and
   explicit error handling. On the GPU, CUDA, Vulkan and GLSL.
+- **Spatial Computing.** Software that has to understand the room it runs in. AR/XR on
+  visionOS with ARKit, RealityKit and Metal, and the perception underneath it.
 - **Security and Low-Level Exploitation.** Reading what the compiler actually emitted.
   x86-64 and ARM64 assembly, how memory-safety bugs turn into exploits, and how to design
   code that rules them out by construction.
@@ -55,7 +57,7 @@ This is the endless pursuit of mastery, and the joy of the craft.
 - **High-Assurance Software.** Every way I can find to catch a bug before it reaches a
   person: static analysis, model checking, deductive verification, fuzzing, sanitizers, and
   property-based and mutation testing.
-- **Research and Tooling.** Computer vision, machine learning and deep learning, AR/XR, and
+- **Research and Tooling.** Computer vision, machine learning and deep learning, and
   benchmarking the ways models fail. LeetCode and interview practice, because a whiteboard
   is its own skill. NixOS, Neovim, Doom Emacs and Org-roam, because the tools should get out
   of the way.
