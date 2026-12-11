@@ -7,7 +7,7 @@ first principles takes years of slow, unglamorous work. This repo and the @no_un
 log are an unscripted record of that time sink as it actually happens. My research and
 publications are on [my website](https://no-unwrap.github.io).
 
-## The mission
+## Mission
 
 Learned components are entering safety-critical systems. The models, the low-level systems
 they run on, and the assurance that they work correctly are usually held by different
