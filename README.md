@@ -93,3 +93,5 @@ Starts after the defense. Where it happens is still open.
 - [Google Scholar](https://scholar.google.com/citations?hl=en&user=BypC2fgAAAAJ)
 - [ORCID](https://orcid.org/0009-0008-0562-859X)
 - [Email](mailto:no.unwrap@gmail.com)
+
+⚙️ Safety Critical • No Unwrap ⚙️
