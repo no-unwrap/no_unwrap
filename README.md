@@ -30,32 +30,32 @@ you are starting over on fundamentals too, put it on while you study or train.
 None of these can be finished. You only get better at them, and I like that about them.
 This is the endless pursuit of mastery, and the joy of the craft.
 
-- **Discipline and training.** Sleep, diet and time management first, because the rest of
+- **Discipline and Training.** Sleep, diet and time management first, because the rest of
   the list depends on them. Then weightlifting and indoor rowing on a Concept2, which keep
   the long hours sustainable.
 - **Mathematics.** Starting over at Serge Lang's *Basic Mathematics*, fractions included:
   arithmetic, algebra, geometry and trigonometry, rebuilt with full proofs. Then calculus,
   linear algebra, probability, information theory, order and lattice theory, graph theory,
   computability and complexity, control theory, and so on.
-- **Physics and astronomy.** Starting over at Newton's laws, free-body diagrams included:
+- **Physics and Astronomy.** Starting over at Newton's laws, free-body diagrams included:
   kinematics, forces, energy and momentum, rebuilt with full derivations. Then Lagrangian
   and Hamiltonian mechanics, electromagnetism, thermodynamics, special and general
   relativity, orbital mechanics, astrophysics, cosmology, and so on.
-- **Systems and GPU compute.** The languages where the machine is still visible: Rust, Zig,
+- **Systems and GPU Compute.** The languages where the machine is still visible: Rust, Zig,
   C, C++ and Ada. Ownership, type-level invariants, allocator discipline, concurrency and
   explicit error handling. On the GPU, CUDA, Vulkan and GLSL.
-- **Security and low-level exploitation.** Reading what the compiler actually emitted.
+- **Security and Low-Level Exploitation.** Reading what the compiler actually emitted.
   x86-64 and ARM64 assembly, how memory-safety bugs turn into exploits, and how to design
   code that rules them out by construction.
-- **Functional programming and formal verification.** The point where a program stops being
+- **Functional Programming and Formal Verification.** The point where a program stops being
   something you run and becomes something you can prove. Haskell, Scala, Elixir and Nix for
   effect tracking, algebraic data types and totality checking. Lean 4, Verus and TLA+.
   Hoare, separation, linear and temporal logic, operational semantics, abstract
   interpretation, and so on.
-- **High-assurance software.** Every way I can find to catch a bug before it reaches a
+- **High-Assurance Software.** Every way I can find to catch a bug before it reaches a
   person: static analysis, model checking, deductive verification, fuzzing, sanitizers, and
   property-based and mutation testing.
-- **Research and tooling.** Computer vision, machine learning and deep learning, AR/XR, and
+- **Research and Tooling.** Computer vision, machine learning and deep learning, AR/XR, and
   benchmarking the ways models fail. LeetCode and interview practice, because a whiteboard
   is its own skill. NixOS, Neovim, Doom Emacs and Org-roam, because the tools should get out
   of the way.
