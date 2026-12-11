@@ -46,12 +46,19 @@ craft.
 - **Discipline and training.** Time management, sleep, diet, lifting weights and indoor rowing
   on a Concept2. The rest of the list depends on them.
 
+## Format
+
+Each session has three parts: a short primer on the rower or the gym floor that sets up the
+problem, a long block of deep work on mathematics or systems code, and an honest debrief.
+Nothing is scripted, and the slow parts stay in.
+
 ## Season One - PhD Recomp
 
 Stripping away the atrophy and rebuilding my mathematics and low-level systems foundation
 from scratch, ahead of my dissertation defense in computer science. I treat it like
-training: volume, progressive overload, and the ugly reps where a proof doesn't click. After
-the defense the log continues: new problems, same rules.
+training: volume, progressive overload, and the ugly reps where a proof doesn't click. The
+first episode goes up in early 2027. After the defense the log continues: new problems, same
+rules.
 
 ## Links
 
