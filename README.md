@@ -14,7 +14,7 @@ they run on, and the assurance that they work correctly are usually held by diff
 people. I want to be an engineer who can be trusted with all three, building systems that
 are verified rather than tested. This archive is the lifelong record of getting there.
 
-## The stack and the grind
+## Themes
 
 - **Mathematics, from ground zero up.** Starting over at Serge Lang's *Basic Mathematics*:
   arithmetic, algebra, geometry and trigonometry, rebuilt with full proofs. Then calculus,
