@@ -19,10 +19,12 @@ are verified rather than tested. This archive is the lifelong record of getting 
 
 ## Themes
 
+All of these are never-ending.
+
 - **Mathematics, from ground zero up.** Starting over at Serge Lang's *Basic Mathematics*:
   arithmetic, algebra, geometry and trigonometry, rebuilt with full proofs. Then calculus,
   linear algebra, probability, information theory, order and lattice theory, graph theory,
-  computability and complexity, and control theory. This one never ends.
+  computability and complexity, and control theory.
 - **Systems and GPU compute.** Rust, Zig, C, C++ and Ada: ownership, type-level invariants,
   allocator discipline, concurrency and explicit error handling. CUDA, Vulkan and GLSL.
 - **Security and low-level exploitation.** x86-64 and ARM64 assembly: how memory-safety bugs
