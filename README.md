@@ -48,8 +48,10 @@ log continues: new problems, same rules.
 - [Website](https://no-unwrap.github.io)
 - [GitHub](https://github.com/no-unwrap)
 - [Substack](https://substack.com/@nounwrap)
-- [Instagram](https://www.instagram.com/no.unwrap)
+- [Instagram](https://www.instagram.com/no_unwrap)
 - [LinkedIn](https://www.linkedin.com/in/no-unwrap)
 - [Google Scholar](https://scholar.google.com/citations?hl=en&user=BypC2fgAAAAJ)
+- [ORCID](https://orcid.org/0009-0008-0562-859X)
+- [Email](mailto:no.unwrap@gmail.com)
 
 ⚙️ Safety Critical • No Unwrap ⚙️
