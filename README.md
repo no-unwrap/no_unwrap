@@ -32,8 +32,8 @@ craft.
   arithmetic, algebra, geometry and trigonometry, rebuilt with full proofs. Then calculus,
   linear algebra, probability, information theory, order and lattice theory, graph theory,
   computability and complexity, and control theory.
-- **Physics.** Relearning it from the ground up, including relativity and the physics of
-  space.
+- **Physics and astronomy.** Starting over at mechanics and working up to relativity, with
+  astronomy and the physics of space along the way.
 - **Systems and GPU compute.** Rust, Zig, C, C++ and Ada: ownership, type-level invariants,
   allocator discipline, concurrency and explicit error handling. CUDA, Vulkan and GLSL.
 - **Security and low-level exploitation.** x86-64 and ARM64 assembly: how memory-safety bugs
