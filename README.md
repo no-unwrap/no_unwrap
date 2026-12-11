@@ -4,10 +4,11 @@
 
 No shortcuts. No one-week mastery hacks. No panics.
 
-Technical skills atrophy when you live in high-level abstractions, and a PhD is a fine way
-to live there. It makes you very good at one narrow thing while everything around it quietly
-rusts. This happens all over STEM. Hand a fourth-year student in computer science, physics
-or mathematics a first-year problem set and watch. Almost nobody says so out loud.
+Technical skills atrophy when you live in high-level abstractions, and a PhD keeps you
+there. It makes you very good at one narrow thing while the fundamentals around it fade.
+This is common across STEM. Many fourth-year students in computer science, physics or
+mathematics would struggle with a first-year problem set outside their area, and few say so
+out loud.
 
 Getting it back from first principles takes years of slow, unglamorous work. It also takes
 sleep, diet, discipline and a schedule that holds, and for me weightlifting and indoor
@@ -31,8 +32,8 @@ None of these can be finished. You only get better at them, and I like that abou
 This is the endless pursuit of mastery, and the joy of the craft.
 
 - **Discipline and training.** Sleep, diet and time management first, because the rest of
-  the list depends on them. Then weightlifting, and long steady rows on a Concept2 erg.
-  The erg does not care how the proof went.
+  the list depends on them. Then weightlifting and indoor rowing on a Concept2, which keep
+  the long hours sustainable.
 - **Mathematics, from ground zero up.** Starting over at Serge Lang's *Basic Mathematics*,
   fractions included: arithmetic, algebra, geometry and trigonometry, rebuilt with full
   proofs. Then calculus, linear algebra, probability, information theory, order and lattice
@@ -67,17 +68,17 @@ This is the endless pursuit of mastery, and the joy of the craft.
 
 Each session has three parts: a short primer on the rower or the gym floor that sets up the
 problem, a long block of deep work on mathematics or systems code, and an honest debrief.
-Nothing is scripted and nothing slow is cut. If a proof takes forty minutes to not work, you
-get the forty minutes.
+Nothing is scripted and nothing slow is cut. If a proof fails for forty minutes, the forty
+minutes stay in.
 
 ## Season One - PhD Recomp
 
-Recomp is a lifting word: lose the fat and build the muscle at the same time. Here it means
-stripping away the atrophy and rebuilding my mathematics and low-level systems foundation
-while the PhD keeps moving, ahead of my dissertation defense in computer science. I treat it
-like training: volume, progressive overload, and the ugly reps where a proof doesn't click.
-The first episode goes up in early 2027. After the defense the log continues: new problems,
-same rules.
+Recomp is borrowed from training, where it means losing fat and building muscle at the same
+time. Here it means stripping away the atrophy and rebuilding my mathematics and low-level
+systems foundation while the PhD keeps moving, ahead of my dissertation defense in computer
+science. I approach it the same way: steady volume, gradual increases in difficulty, and the
+failed attempts left in. The first episode goes up in early 2027. After the defense the log
+continues: new problems, same rules.
 
 ## Links
 
