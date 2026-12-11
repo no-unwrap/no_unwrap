@@ -10,8 +10,8 @@ rusts. This happens all over STEM. Hand a fourth-year student in computer scienc
 or mathematics a first-year problem set and watch. Almost nobody says so out loud.
 
 Getting it back from first principles takes years of slow, unglamorous work. It also takes
-sleep, diet, discipline and a schedule that holds, and for me a barbell and a rowing
-machine. This repo and the [@no_unwrap](https://www.youtube.com/@no_unwrap) YouTube channel
+sleep, diet, discipline and a schedule that holds, and for me weightlifting and indoor
+rowing. This repo and the [@no_unwrap](https://www.youtube.com/@no_unwrap) YouTube channel
 are an unscripted record of that time sink as it actually happens. My research and
 publications are on [my website](https://no-unwrap.github.io).
 
@@ -31,7 +31,7 @@ None of these can be finished. You only get better at them, and I like that abou
 This is the endless pursuit of mastery, and the joy of the craft.
 
 - **Discipline and training.** Sleep, diet and time management first, because the rest of
-  the list depends on them. Then lifting weights, and long steady rows on a Concept2 erg.
+  the list depends on them. Then weightlifting, and long steady rows on a Concept2 erg.
   The erg does not care how the proof went.
 - **Mathematics, from ground zero up.** Starting over at Serge Lang's *Basic Mathematics*,
   fractions included: arithmetic, algebra, geometry and trigonometry, rebuilt with full
