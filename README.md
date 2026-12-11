@@ -33,10 +33,10 @@ This is the endless pursuit of mastery, and the joy of the craft.
 - **Discipline and training.** Sleep, diet and time management first, because the rest of
   the list depends on them. Then weightlifting and indoor rowing on a Concept2, which keep
   the long hours sustainable.
-- **Mathematics, from ground zero up.** Starting over at Serge Lang's *Basic Mathematics*,
-  fractions included: arithmetic, algebra, geometry and trigonometry, rebuilt with full
-  proofs. Then calculus, linear algebra, probability, information theory, order and lattice
-  theory, graph theory, computability and complexity, control theory, and so on.
+- **Mathematics.** Starting over at Serge Lang's *Basic Mathematics*, fractions included:
+  arithmetic, algebra, geometry and trigonometry, rebuilt with full proofs. Then calculus,
+  linear algebra, probability, information theory, order and lattice theory, graph theory,
+  computability and complexity, control theory, and so on.
 - **Physics and astronomy.** Starting over at Newton's laws, free-body diagrams included:
   kinematics, forces, energy and momentum, rebuilt with full derivations. Then Lagrangian
   and Hamiltonian mechanics, electromagnetism, thermodynamics, special and general
