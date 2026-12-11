@@ -1,0 +1,47 @@
+#!/bin/sh
+set -eu
+
+root=$(cd "$(dirname "$0")" && pwd)
+season=${SEASON:-season-1-phd-recomp}
+dir=$root/$season
+
+last=0
+for d in "$dir"/day-[0-9][0-9][0-9]; do
+  [ -d "$d" ] || continue
+  n=$(printf '%s' "${d##*/day-}" | sed 's/^0*//')
+  if [ "${n:-0}" -gt "$last" ]; then
+    last=${n:-0}
+  fi
+done
+
+next=$((last + 1))
+name=$(printf 'day-%03d' "$next")
+day=$dir/$name
+
+mkdir -p "$day/notes" "$day/code"
+
+cat > "$day/README.md" <<EOF
+---
+day: $next
+date: $(date +%Y-%m-%d)
+video:
+hours:
+topics: []
+---
+
+# Day $next
+
+## Session log
+
+## References
+
+## Timestamps
+EOF
+
+printf '%s\n' "$day"
+
+remote=$(git -C "$root" remote get-url origin 2>/dev/null || true)
+remote=${remote%.git}
+if [ -n "$remote" ]; then
+  printf '%s/tree/main/%s/%s\n' "$remote" "$season" "$name"
+fi
