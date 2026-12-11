@@ -20,22 +20,19 @@ day=$dir/$name
 
 mkdir -p "$day/notes" "$day/code"
 
-cat > "$day/README.md" <<EOF
----
-day: $next
-date: $(date +%Y-%m-%d)
-video:
-hours:
-topics: []
----
+cat > "$day/README.org" <<EOF
+* Day $next
 
-# Day $next
+- Date :: $(date +%Y-%m-%d)
+- Video ::
+- Hours ::
+- Topics ::
 
-## Session log
+** Session log
 
-## References
+** References
 
-## Timestamps
+** Timestamps
 EOF
 
 printf '%s\n' "$day"
