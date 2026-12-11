@@ -39,6 +39,7 @@ craft.
 - **Research and tooling.** Computer vision, machine learning and deep learning, AR/XR and
   failure-mode benchmarking. LeetCode and interview practice. NixOS, Neovim, Doom Emacs and
   Org-roam.
+- **Entrepreneurship.** Learning how to build a company from the ground up.
 - **Discipline and training.** Time management, sleep, diet, lifting weights and indoor rowing
   on a Concept2. The rest of the list depends on them.
 
