@@ -17,6 +17,9 @@ they run on, and the assurance that they work correctly are usually held by diff
 people. I want to be an engineer who can be trusted with all three, building systems that
 are verified rather than tested. This archive is the lifelong record of getting there.
 
+Tutorials compress forty frustrating hours into twelve minutes. This keeps the hours in. If
+you are starting over on fundamentals too, put it on while you study or train.
+
 ## Themes
 
 All of these are never-ending. This is the endless pursuit of mastery, and the joy of the
@@ -46,8 +49,9 @@ craft.
 ## Season One - PhD Recomp
 
 Stripping away the atrophy and rebuilding my mathematics and low-level systems foundation
-from scratch, ahead of my dissertation defense in computer science. After the defense the
-log continues: new problems, same rules.
+from scratch, ahead of my dissertation defense in computer science. I treat it like
+training: volume, progressive overload, and the ugly reps where a proof doesn't click. After
+the defense the log continues: new problems, same rules.
 
 ## Links
 
