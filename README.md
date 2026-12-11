@@ -2,25 +2,16 @@
 
 An unscripted video log of learning hard technical things from first principles.
 
-Skills atrophy when they go unused, and getting them back takes years of slow work. This is a
-record of that work as it happens: relearning what has faded and learning what is new, at the
-speed it actually goes.
+I am a computer vision researcher working toward a PhD in computer science, and alongside
+that I am learning to build safety-critical systems. Skills atrophy when they go unused, and
+some of mine have. Getting them back, and adding the ones I never had, takes years of slow
+work. This is a record of that work as it happens, at the speed it actually goes.
 
-What it covers:
+Most of it is mathematics and systems programming. The mathematics is the long part: logic,
+type theory, order and lattice theory, probability, and whatever else formal methods turn
+out to need, done with rigor. The systems work is Rust down to unsafe code and memory
+models, Vulkan and CUDA, and the verification and testing that safety-critical software
+asks for. Around that sit machine learning and deep learning, my research, Neovim and
+Emacs, and LeetCode and interview practice.
 
-- Rust and systems programming: memory models, unsafe code, concurrency and error handling
-- Vulkan
-- CUDA
-- Machine learning and deep learning
-- Safety-critical software: static analysis, model checking, deductive verification, fuzzing,
-  sanitizers, and property-based and mutation testing
-- Formal methods: type theory and refinement types, Hoare logic and separation logic, linear
-  and affine logic, temporal logic, operational semantics, abstract interpretation and Datalog
-- Mathematics, with extensive training and rigor: order and lattice theory, graph theory,
-  probability theory, information theory, decidability and computational complexity, and
-  control theory
-- Neovim and Emacs
-- Research
-- LeetCode and interview practice
-
-The list will grow.
+The first stretch runs up to my dissertation defense.
