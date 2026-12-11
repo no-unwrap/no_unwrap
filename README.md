@@ -1,7 +1,5 @@
 # @no_unwrap
 
-Computer vision researcher and aspiring cert-grade systems + security engineer.
-
 No shortcuts. No one-week mastery hacks. No panics.
 
 Technical skills atrophy when you live in high-level abstractions, and rebuilding them from
