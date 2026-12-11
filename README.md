@@ -30,14 +30,18 @@ you are starting over on fundamentals too, put it on while you study or train.
 None of these can be finished. You only get better at them, and I like that about them.
 This is the endless pursuit of mastery, and the joy of the craft.
 
+- **Discipline and training.** Sleep, diet and time management first, because the rest of
+  the list depends on them. Then lifting weights, and long steady rows on a Concept2 erg.
+  The erg does not care how the proof went.
 - **Mathematics, from ground zero up.** Starting over at Serge Lang's *Basic Mathematics*,
   fractions included: arithmetic, algebra, geometry and trigonometry, rebuilt with full
   proofs. Then calculus, linear algebra, probability, information theory, order and lattice
   theory, graph theory, computability and complexity, and control theory.
-- **Physics and astronomy.** Back to a block sliding down an inclined plane. Mechanics
-  first, the way Newton did it and then the way Lagrange and Hamilton redid it, then fields
-  and light, and only then relativity. Astronomy runs alongside, from how an orbit works out
-  to stars, galaxies and the universe at large.
+- **Physics and astronomy, from the inclined plane to the event horizon.** Starting over at
+  Newton's laws, free-body diagrams included: kinematics, forces, energy and momentum,
+  rebuilt with full derivations. Then Lagrangian and Hamiltonian mechanics,
+  electromagnetism, thermodynamics, special and general relativity, orbital mechanics,
+  astrophysics and cosmology.
 - **Systems and GPU compute.** The languages where the machine is still visible: Rust, Zig,
   C, C++ and Ada. Ownership, type-level invariants, allocator discipline, concurrency and
   explicit error handling. On the GPU, CUDA, Vulkan and GLSL.
@@ -58,9 +62,6 @@ This is the endless pursuit of mastery, and the joy of the craft.
   of the way.
 - **Entrepreneurship.** Building a company and a brand from nothing, learned the same way as
   everything else here: slowly, and by doing it.
-- **Discipline and training.** Sleep, diet and time management, because nothing above
-  survives without them. Lifting weights, and long steady rows on a Concept2 erg. The erg
-  does not care how the proof went.
 
 ## Format
 
