@@ -10,69 +10,132 @@ semester of an undergraduate degree to doctoral level. Drafted 2026-12-11.
 * How to read this
 
 - Each pairing is one mathematics subject and one computer science subject, studied
-  together. There are 33, in four phases. The numbers give one valid order.
+  together. There are 34, in four phases. The numbers give one valid order.
 - Each subject is anchored to the MIT and CMU courses that teach it, and lists at least
   three books.
 - =[X]= means the book is in the Zotero library (checked against the Better BibTeX export
   of 2026-12-09, 294 books) and carries its citation key. =[ ]= means it is *missing*. The
   count after each subject heading is held / listed.
 - "Free online" is said only where the author or publisher gives the book away.
-- A lab line names the languages and tools the pairing is practised in. This is where the
-  README's languages live.
+- A lab line names the languages and tools the pairing is practised in. The languages
+  table below says where each one is met.
 - Where a pairing has no real mathematical link, the "Why together" line says so.
 - Course numbers and titles were checked in December 2026 against MIT's 2026-27 Bulletin
   and CMU's 2026-27 catalog and Schedule of Classes. Where a course has stopped running,
   its line says so. Several graduate subjects are listed as not offered regularly: MIT
   6.5110, 6.5850, 6.7100J, 6.7710, 6.7940 and 18.330, and CMU 15-812.
 
+* Trajectory
+
+The README's aim is to be trusted with three things that are usually held by different
+people: the models, the low-level systems they run on, and the assurance that they work
+correctly. The order of the pairings follows from that.
+
+- Phase I rebuilds the common foundation in Python, C and C++: programs, machines and
+  proofs.
+- Phase II goes down before it goes up. Security, operating systems and the GPU come first,
+  then machine learning and vision, then the first tools of assurance. Rust enters in
+  pairing 9, as the answer to the bugs exploited there.
+- Phase III is the theory under the assurance, with control and learned agents beside it.
+- Phase IV is the assurance itself. It ends where the three meet: learned components that
+  can be assured (33), and the certification of the systems they enter (34).
+
+Two threads run through all four phases. The memory-safety bug is met at the machine level
+(4), exploited (9), caught at run time (16), ruled out by types and ownership (18, 27) and
+proved absent (26). And the work moves from tested to verified: testing (16), analysis
+(17), model checking (25), proof (26, 28).
+
+| Strand            | Phase II      | Phase III      | Phase IV   |
+|-------------------+---------------+----------------+------------|
+| Low-level systems | 9, 10, 11, 15 | 23, 24         | 29, 30, 31 |
+| Models            | 12, 13        | 21, 22         | 32         |
+| Assurance         | 14, 16, 17    | 18, 19, 20, 25 | 26, 27, 28 |
+| Where they meet   |               |                | 33, 34     |
+
 * Overview
 
-| No | Mathematics                                           | Computer science                                                   |
-|----+-------------------------------------------------------+--------------------------------------------------------------------|
-|    | *Phase I: undergraduate foundations*                  |                                                                    |
-|  1 | Basic mathematics, with proofs                        | Programming fundamentals                                           |
-|  2 | Discrete mathematics and proof                        | Functional programming                                             |
-|  3 | Single-variable calculus                              | Imperative programming and data structures in C                    |
-|  4 | Linear algebra                                        | Computer systems and machine organization                          |
-|  5 | Multivariable calculus and differential equations     | Software construction                                              |
-|  6 | Probability                                           | Algorithms and data structures                                     |
-|  7 | Mathematical logic and set theory                     | Theory of computation                                              |
-|  8 | Real analysis                                         | Design and analysis of algorithms                                  |
-|----+-------------------------------------------------------+--------------------------------------------------------------------|
-|    | *Phase II: undergraduate core*                        |                                                                    |
-|  9 | Combinatorics and graph theory                        | Compilers                                                          |
-| 10 | Abstract algebra and number theory                    | Computer security and cryptography                                 |
-| 11 | Stochastic processes, queueing and simulation         | Operating systems and networks                                     |
-| 12 | Numerical analysis and numerical linear algebra       | Parallel architecture, GPUs and performance engineering            |
-| 13 | Optimization                                          | Machine learning                                                   |
-| 14 | Fourier and complex analysis, signals and PDEs        | Computer graphics and computer vision                              |
-| 15 | Mathematical statistics and sampling                  | Software testing and dynamic analysis                              |
-| 16 | Order and lattice theory                              | Program analysis and abstract interpretation                       |
-|----+-------------------------------------------------------+--------------------------------------------------------------------|
-|    | *Phase III: graduate core*                            |                                                                    |
-| 17 | Lambda calculus and type theory                       | Type systems                                                       |
-| 18 | Category theory                                       | Semantics of programming languages                                 |
-| 19 | Computability and incompleteness                      | Computational complexity                                           |
-| 20 | Measure theory, functional analysis and probability   | Randomized and approximation algorithms                            |
-| 21 | Dynamic programming, stochastic control and games     | Deep learning, language models and agents                          |
-| 22 | Finite model theory                                   | Databases and Datalog                                              |
-| 23 | Dynamical systems and control theory                  | Embedded, real-time and cyber-physical systems                     |
-| 24 | Temporal and modal logic                              | Model checking, specification and runtime verification             |
-|----+-------------------------------------------------------+--------------------------------------------------------------------|
-|    | *Phase IV: doctoral, the assurance stack*             |                                                                    |
-| 25 | Model theory and decidable theories                   | Deductive verification and SMT                                     |
-| 26 | Proof theory and substructural logics                 | Ownership: linear types, separation logic and Rust semantics       |
-| 27 | Dependent type theory                                 | Interactive theorem proving and verified systems                   |
-| 28 | Topology                                              | Concurrency and distributed computing                              |
-| 29 | Elliptic curves, lattices and algebraic number theory | Cryptographic foundations and tamper-evident logs                  |
-| 30 | Information theory                                    | Protection: reference monitors, capabilities, information flow and privacy |
-| 31 | High-dimensional probability and learning theory      | Assurance of learned components                                    |
-| 32 | Reliability theory and risk analysis                  | Safety-critical software engineering and certification             |
-| 33 | Differential geometry and Lie groups                  | Geometric vision and spatial computing                             |
+| No | Mathematics                                           | Computer science                                                           |
+|----+-------------------------------------------------------+----------------------------------------------------------------------------|
+|    | *Phase I: undergraduate foundations*                  |                                                                            |
+|  1 | Basic mathematics                                     | Programming fundamentals                                                   |
+|  2 | Discrete mathematics and proof                        | Fundamentals of programming                                                |
+|  3 | Single-variable calculus                              | Imperative programming and data structures in C                            |
+|  4 | Linear algebra                                        | Computer systems and machine organization                                  |
+|  5 | Multivariable calculus and differential equations     | Software construction                                                      |
+|  6 | Probability                                           | Algorithms and data structures                                             |
+|  7 | Mathematical logic and set theory                     | Theory of computation                                                      |
+|  8 | Real analysis                                         | Design and analysis of algorithms                                          |
+|----+-------------------------------------------------------+----------------------------------------------------------------------------|
+|    | *Phase II: undergraduate core*                        |                                                                            |
+|  9 | Number theory                                         | Computer security and cryptography                                         |
+| 10 | Stochastic processes, queueing and simulation         | Operating systems and networks                                             |
+| 11 | Numerical analysis and numerical linear algebra       | Parallel architecture, GPUs and performance engineering                    |
+| 12 | Optimization                                          | Machine learning                                                           |
+| 13 | Fourier and complex analysis, signals and PDEs        | Computer graphics and computer vision                                      |
+| 14 | Abstract algebra                                      | Functional programming                                                     |
+| 15 | Combinatorics and graph theory                        | Compilers                                                                  |
+| 16 | Mathematical statistics and sampling                  | Software testing and dynamic analysis                                      |
+| 17 | Order and lattice theory                              | Program analysis and abstract interpretation                               |
+|----+-------------------------------------------------------+----------------------------------------------------------------------------|
+|    | *Phase III: graduate core*                            |                                                                            |
+| 18 | Lambda calculus and type theory                       | Type systems                                                               |
+| 19 | Category theory                                       | Semantics of programming languages                                         |
+| 20 | Computability and incompleteness                      | Computational complexity                                                   |
+| 21 | Measure theory, functional analysis and probability   | Randomized and approximation algorithms                                    |
+| 22 | Dynamic programming, stochastic control and games     | Deep learning, language models and agents                                  |
+| 23 | Finite model theory                                   | Databases and Datalog                                                      |
+| 24 | Dynamical systems and control theory                  | Embedded, real-time and cyber-physical systems                             |
+| 25 | Temporal and modal logic                              | Model checking, specification and runtime verification                     |
+|----+-------------------------------------------------------+----------------------------------------------------------------------------|
+|    | *Phase IV: doctoral, the assurance stack*             |                                                                            |
+| 26 | Model theory and decidable theories                   | Deductive verification and SMT                                             |
+| 27 | Proof theory and substructural logics                 | Ownership: linear types, separation logic and Rust semantics               |
+| 28 | Dependent type theory                                 | Interactive theorem proving and verified systems                           |
+| 29 | Topology                                              | Concurrency and distributed computing                                      |
+| 30 | Elliptic curves, lattices and algebraic number theory | Cryptographic foundations and tamper-evident logs                          |
+| 31 | Information theory                                    | Protection: reference monitors, capabilities, information flow and privacy |
+| 32 | Differential geometry and Lie groups                  | Geometric vision and spatial computing                                     |
+| 33 | High-dimensional probability and learning theory      | Assurance of learned components                                            |
+| 34 | Reliability theory and risk analysis                  | Safety-critical software engineering and certification                     |
+
+* Languages
+
+The twenty languages and tools named on the GitHub profile, in its six rows, and the
+pairings whose labs use them. Phase I holds to three of them. Each of the others enters
+once and comes back.
+
+| Paradigm     | Language        | Pairings                                                              |
+|--------------+-----------------+-----------------------------------------------------------------------|
+| Systems      | C               | 3, 4, 9, 10                                                           |
+|              | C++             | 5, 6, 7, 8, 11, 13, 29, 32                                            |
+|              | Rust            | 9, 10, 15, 16, 17, 18, 21, 23, 24, 25, 26, 27, 28, 29, 30, 31, 33, 34 |
+|              | Zig             | 10, 24                                                                |
+|              | Ada             | 24, 34                                                                |
+|--------------+-----------------+-----------------------------------------------------------------------|
+| Security     | x86-64 assembly | 4, 9, 11                                                              |
+|              | ARM64 assembly  | 4, 9, 11, 15                                                          |
+|--------------+-----------------+-----------------------------------------------------------------------|
+| Functional   | Haskell         | 14, 18, 19                                                            |
+|              | Scala           | 18, 19                                                                |
+|              | Elixir          | 19, 29                                                                |
+|              | Nix             | 14, 15                                                                |
+|--------------+-----------------+-----------------------------------------------------------------------|
+| Verification | Lean 4          | 14, 20, 28                                                            |
+|              | Verus           | 26, 31                                                                |
+|              | TLA+            | 25, 29                                                                |
+|--------------+-----------------+-----------------------------------------------------------------------|
+| Research     | Python          | 1, 2, 6, 7, 12, 22, 33                                                |
+|              | Swift           | 13, 32                                                                |
+|              | LaTeX           | 12, 20, 33                                                            |
+|--------------+-----------------+-----------------------------------------------------------------------|
+| GPU          | CUDA            | 11, 22                                                                |
+|              | Vulkan          | 11, 13                                                                |
+|              | GLSL            | 11, 13                                                                |
 
 * Phase I: undergraduate foundations
 
 The first two years of a double major: semesters one to four. Everything later assumes it.
+The languages written are Python, C and C++. Assembly is read beside the C in pairing 4.
 
 ** 01 Basic mathematics / Programming fundamentals
 Why together: both start from nothing. There is no deeper link.
@@ -86,15 +149,16 @@ Why together: both start from nothing. There is no deeper link.
 *** Computer science: Programming fundamentals [2/4]
 - Courses :: MIT 6.100A Introduction to Computer Science Programming in Python · CMU 15-112 Fundamentals of Programming and Computer Science
 - [ ] Guttag, /Introduction to Computation and Programming Using Python/ (3rd ed., 2021), the 6.100A text — missing
-- [ ] Felleisen, Findler, Flatt & Krishnamurthi, /How to Design Programs/ (2nd ed., 2018) — missing (free online)
+- [ ] Downey, /Think Python/ (3rd ed., 2024) — missing (free online)
 - [X] Lutz, /Learning Python/ (6th ed., 2025) [cite:@lutzLearningPythonPowerful2025]
 - [X] Beazley, /Python Distilled/ (2021) [cite:@beazleyPythonDistilled2021]
 *** Lab
 Python, at the pace of the two courses' problem sets. LeetCode starts here and runs
 through every phase.
 
-** 02 Discrete mathematics and proof / Functional programming
-Why together: induction is recursion, and a proof by cases is a pattern match.
+** 02 Discrete mathematics and proof / Fundamentals of programming
+Why together: induction is recursion. A recursive function is correct for the same reason
+its proof is.
 *** Mathematics: Discrete mathematics and proof [3/5]
 - Courses :: MIT 6.1200J Mathematics for Computer Science · CMU 21-127 Concepts of Mathematics, 15-151 Mathematical Foundations for Computer Science
 - [ ] Lehman, Leighton & Meyer, /Mathematics for Computer Science/ (2018 revision), the 6.1200 text — missing (free online)
@@ -102,15 +166,16 @@ Why together: induction is recursion, and a proof by cases is a pattern match.
 - [X] Rosen, /Discrete Mathematics and Its Applications/ (8th ed., 2018) [cite:@rosenDiscreteMathematicsIts2018]
 - [X] Graham, Knuth & Patashnik, /Concrete Mathematics/ (2nd ed., 1994) [cite:@grahamConcreteMathematicsFoundation1994]
 - [ ] Newstead, /An Infinite Descent into Pure Mathematics/, the CMU 21-127 text — missing (free online)
-*** Computer science: Functional programming [1/4]
-- Courses :: CMU 15-150 Principles of Functional Programming · MIT has no current equivalent; its 6.001 tradition is the first book below
+*** Computer science: Fundamentals of programming [2/4]
+- Courses :: MIT 6.1010 Fundamentals of Programming · CMU has no separate course; 15-112 and 15-122 cover the ground between them
+- [ ] DeNero, /Composing Programs/ — missing (free online)
 - [ ] Abelson & Sussman, /Structure and Interpretation of Computer Programs/ (2nd ed., 1996) — missing (free online)
-- [ ] Hutton, /Programming in Haskell/ (2nd ed., 2016) — missing
-- [X] Allen & Moronuki, /Haskell Programming from First Principles/ (2016) [cite:@allenHaskellProgrammingFirst2016]
-- [ ] Okasaki, /Purely Functional Data Structures/ (1998) — missing
+- [X] Ramalho, /Fluent Python/ (2nd ed., 2022) [cite:@ramalhoFluentPythonClear2022]
+- [X] Slatkin, /Effective Python/ (3rd ed., 2024) [cite:@slatkinEffectivePython1252024]
 *** Lab
-Haskell. Write the standard list and tree functions and prove their laws by induction on
-paper, then state the same laws as QuickCheck properties.
+Python. Recursion over lists and trees, each function with its induction proof on paper
+beside it, and the same laws stated as Hypothesis properties. Then an interpreter for a
+small language.
 
 ** 03 Single-variable calculus / Imperative programming and data structures in C
 Why together: same-term load. The one shared habit is saying exactly what stays true, of a
@@ -122,17 +187,17 @@ limit or of a loop.
 - [ ] Spivak, /Calculus/ (4th ed., 2008) — missing
 - [ ] Apostol, /Calculus, Volume 1/ (2nd ed., 1967), the text of MIT's former 18.014 — missing
 *** Computer science: Imperative programming and data structures in C [2/4]
-- Courses :: CMU 15-122 Principles of Imperative Computation · MIT 6.1010 Fundamentals of Programming, 6.1903 Introduction to Low-level Programming in C and Assembly
+- Courses :: CMU 15-122 Principles of Imperative Computation · MIT 6.1903 Introduction to Low-level Programming in C and Assembly
 - [X] Kernighan & Ritchie, /The C Programming Language/ (2nd ed., 1988) [cite:@kernighanProgrammingLanguage1988]
 - [X] King, /C Programming: A Modern Approach/ (2nd ed., 2008) [cite:@kingProgrammingModernApproach2008]
 - [ ] Gries, /The Science of Programming/ (1981) — missing
 - [ ] Sedgewick, /Algorithms in C, Parts 1-4/ (3rd ed., 1997) — missing
 *** Lab
-C, then the same structures in Zig. Every function carries its precondition, postcondition
-and loop invariant, as 15-122 requires. Write an allocator by hand.
+C. Every function carries its precondition, postcondition and loop invariant, as 15-122
+requires. Write an allocator by hand.
 
 ** 04 Linear algebra / Computer systems and machine organization
-Why together: same-term load. Linear algebra pays off in pairings 12, 13 and 14.
+Why together: same-term load. Linear algebra pays off in pairings 11, 12 and 13.
 *** Mathematics: Linear algebra [3/5]
 - Courses :: MIT 18.06 Linear Algebra, 18.700 Linear Algebra (with proofs) · CMU 21-241 Matrices and Linear Transformations, 21-341 Linear Algebra
 - [X] Strang, /Introduction to Linear Algebra/ (5th ed., 2016), the 18.06 text [cite:@strangIntroductionLinearAlgebra2016]
@@ -147,8 +212,8 @@ Why together: same-term load. Linear algebra pays off in pairings 12, 13 and 14.
 - [X] Harris & Harris, /Digital Design and Computer Architecture/ (ARM ed., 2016) [cite:@harrisDigitalDesignComputer2016]
 - [X] Hyde, /The Art of Assembly Language/ (2nd ed., 2010) [cite:@hydeArtAssemblyLanguage2010]
 *** Lab
-x86-64 and ARM64 assembly. Read what the compiler emitted for the C of pairing 3, and do
-the 15-213 bomb and attack labs.
+C, with x86-64 and ARM64 assembly read beside it: what the compiler emitted for the C of
+pairing 3, and the 15-213 bomb and attack labs.
 
 ** 05 Multivariable calculus and differential equations / Software construction
 Why together: same-term load. There is no deeper link.
@@ -159,16 +224,19 @@ Why together: same-term load. There is no deeper link.
 - [X] Edwards, Penney & Calvis, /Differential Equations and Linear Algebra/ (4th ed., 2017) [cite:@edwardsDifferentialEquationsLinear2017]
 - [ ] Hubbard & Hubbard, /Vector Calculus, Linear Algebra, and Differential Forms/ (5th ed., 2015) — missing
 - [ ] Apostol, /Calculus, Volume 2/ (2nd ed., 1969) — missing
-*** Computer science: Software construction [4/5]
+*** Computer science: Software construction [5/6]
 - Courses :: MIT 6.1020 Software Construction · CMU 17-214 Principles of Software Construction (its title through spring 2026; the number now carries Agentic Software Development)
+- [X] Stroustrup, /Programming: Principles and Practice Using C++/ (3rd ed., 2024) [cite:@stroustrupProgrammingPrinciplesPractice2024]
+- [X] Stroustrup, /A Tour of C++/ (3rd ed., 2022) [cite:@stroustrupTour2022]
 - [X] Ousterhout, /A Philosophy of Software Design/ (2nd ed., 2021) [cite:@ousterhoutPhilosophySoftwareDesign2021]
 - [X] McConnell, /Code Complete/ (2nd ed., 2004) [cite:@mcconnellCodeCompletePractical2004]
-- [X] Klabnik & Nichols, /The Rust Programming Language/ [cite:@klabnikRustProgrammingLanguage]
-- [X] Blandy & Orendorff, /Programming Rust/ (1st ed., 2017; the 2nd ed. of 2021 is current) [cite:@blandyProgrammingRustFast2017]
+- [X] Gamma, Helm, Johnson & Vlissides, /Design Patterns/ (1995) [cite:@gammaDesignPatternsElements1995]
 - [ ] Liskov & Guttag, /Program Development in Java: Abstraction, Specification, and Object-Oriented Design/ (2000) — missing
 *** Lab
-Rust. A first real project with every lint at its strictest, modules as facades, tests
-outside the source tree, and no =unwrap=. Version control in jj, the environment in Nix.
+C++. Neither course is taught in it; the subject carries over. A first real project with
+warnings as errors and the sanitizers on: value types and RAII in place of raw ownership,
+generic code composed at compile time, small interfaces over deep modules, tests outside
+the source tree. Version control in jj.
 
 ** 06 Probability / Algorithms and data structures
 Why together: hashing, randomized quicksort and average-case analysis are probability.
@@ -188,9 +256,10 @@ Why together: hashing, randomized quicksort and average-case analysis are probab
 - [X] Knuth, /The Art of Computer Programming, Volume 3: Sorting and Searching/ (2nd ed., 1998) [cite:@knuthArtComputerProgramming1998]
 - [ ] Acar & Blelloch, /Algorithms: Parallel and Sequential/, the 15-210 text — missing (free online)
 *** Lab
-Rust and C++. Interview practice in earnest: /Elements of Programming Interviews/
-[cite:@azizElementsProgrammingInterviews2015] and /Cracking the Coding Interview/
-[cite:@mcdowellCrackingCodingInterview2015] are both in the library.
+Python and C++. Interview practice in earnest: /Elements of Programming Interviews/ in
+both languages [cite:@azizElementsProgrammingInterviews2015]
+[cite:@azizElementsProgrammingInterviews2017] and /Cracking the Coding Interview/
+[cite:@mcdowellCrackingCodingInterview2015] are in the library.
 
 ** 07 Mathematical logic and set theory / Theory of computation
 Why together: one subject seen twice, as what can be proved and as what can be computed.
@@ -207,8 +276,8 @@ Why together: one subject seen twice, as what can be proved and as what can be c
 - [ ] Kozen, /Automata and Computability/ (1997) — missing
 - [ ] Hopcroft, Motwani & Ullman, /Introduction to Automata Theory, Languages, and Computation/ (3rd ed., 2006) — missing
 *** Lab
-Rust. A regular-expression engine by way of automata, and a Turing-machine simulator. First
-exercises in Lean 4, proving the propositional and first-order facts of the logic text.
+C++ and Python. A regular-expression engine by way of automata, and a Turing-machine
+simulator.
 
 ** 08 Real analysis / Design and analysis of algorithms
 Why together: asymptotics, recurrences and amortized bounds are analysis in the small.
@@ -230,10 +299,139 @@ C++. Implement and measure: amortized structures against their potential-functio
 
 * Phase II: undergraduate core
 
-The upper-division years: semesters five to eight. The systems and security courses are
-here.
+The upper-division years: semesters five to eight. It goes down before it goes up:
+security, operating systems and the GPU first, then machine learning and vision, then the
+first tools of assurance. Rust enters in pairing 9.
 
-** 09 Combinatorics and graph theory / Compilers
+** 09 Number theory / Computer security and cryptography
+Why together: the primitives live in modular arithmetic and finite fields. The first book
+develops the algebra it needs; pairing 14 gives it in full.
+*** Mathematics: Number theory [0/3]
+- Courses :: MIT 18.781 Theory of Numbers · CMU 21-441 Number Theory
+- [ ] Shoup, /A Computational Introduction to Number Theory and Algebra/ (2nd ed., 2008) — missing (free online)
+- [ ] Niven, Zuckerman & Montgomery, /An Introduction to the Theory of Numbers/ (5th ed., 1991) — missing
+- [ ] Ireland & Rosen, /A Classical Introduction to Modern Number Theory/ (2nd ed., 1990) — missing
+*** Computer science: Computer security and cryptography [5/6]
+- Courses :: MIT 6.1600 Foundations of Computer Security, 6.5660 Computer Systems Security · CMU 15-330 Introduction to Computer Security, 15-356 Introduction to Cryptography
+- [X] Anderson, /Security Engineering/ (2nd ed., 2008; the 3rd ed. of 2020 is current) [cite:@andersonSecurityEngineeringGuide2008]
+- [X] Aumasson, /Serious Cryptography/ (1st ed., 2017) [cite:@aumassonSeriousCryptographyPractical2017]
+- [X] Ferguson, Schneier & Kohno, /Cryptography Engineering/ (2010) [cite:@fergusonCryptographyEngineeringDesign2010]
+- [X] Erickson, /Hacking: The Art of Exploitation/ (2nd ed., 2008) [cite:@ericksonHackingArtExploitation2008]
+- [X] Andriesse, /Practical Binary Analysis/ (2018) [cite:@andriessePracticalBinaryAnalysis2018]
+- [ ] Katz & Lindell, /Introduction to Modern Cryptography/ (3rd ed., 2020) — missing
+*** Lab
+C and assembly on x86-64 and ARM64: stack and heap corruption through to return-oriented
+programming, then the same bugs caught by AddressSanitizer. Rust enters here, from
+/The Rust Programming Language/ [cite:@klabnikRustProgrammingLanguage] and
+/Programming Rust/ [cite:@blandyProgrammingRustFast2017]: the same programs again, where
+those bugs do not compile, and with no =unwrap=. Then SHA-256 and Ed25519 verification in
+Rust, from their specifications, against the published vectors.
+
+** 10 Stochastic processes, queueing and simulation / Operating systems and networks
+Why together: schedulers, buffers and links are queues.
+*** Mathematics: Stochastic processes, queueing and simulation [3/6]
+- Courses :: MIT 6.7710 Discrete Stochastic Processes, 18.615 Introduction to Stochastic Processes · CMU 36-410 Introduction to Probability Modeling, 21-326 Markov Chains: Theory, Simulation and Applications, 15-857 Analytical Performance Modeling and Design of Computer Systems
+- [X] Durrett, /Essentials of Stochastic Processes/ (3rd ed., 2016) [cite:@durrettEssentialsStochasticProcesses2016]
+- [X] Robert & Casella, /Monte Carlo Statistical Methods/ (2nd ed., 2004) [cite:@robertMonteCarloStatistical2010]
+- [X] Tay, /Analytical Performance Modeling for Computer Systems/ (3rd ed., 2018) [cite:@tayAnalyticalPerformanceModeling2018]
+- [ ] Gallager, /Stochastic Processes: Theory for Applications/ (2013) — missing
+- [ ] Norris, /Markov Chains/ (1997) — missing
+- [ ] Harchol-Balter, /Performance Modeling and Design of Computer Systems/ (2013), the 15-857 text — missing
+*** Computer science: Operating systems and networks [3/5]
+- Courses :: MIT 6.1810 Operating System Engineering, 6.1800 Computer Systems Engineering · CMU 15-410 Operating System Design and Implementation, 15-441 Networking and the Internet
+- [X] Arpaci-Dusseau & Arpaci-Dusseau, /Operating Systems: Three Easy Pieces/ (2019) [cite:@arpaci-dusseauOperatingSystemsThree2019]
+- [X] Kerrisk, /The Linux Programming Interface/ (2010) [cite:@kerriskLinuxProgrammingInterface2010]
+- [X] Kurose & Ross, /Computer Networking: A Top-Down Approach/ (8th ed., 2020) [cite:@kuroseComputerNetworkingTopDown2020]
+- [ ] Cox, Kaashoek & Morris, /xv6: A Simple, Unix-like Teaching Operating System/, the 6.1810 text — missing (free online)
+- [ ] Saltzer & Kaashoek, /Principles of Computer System Design/ (2009), the 6.1800 text — missing
+*** Lab
+C, Zig and Rust. The xv6 labs, with the allocator of pairing 3 written again in Zig. A
+process sandbox built from nothing with namespaces, Landlock and seccomp. A kernel hook in
+eBPF on the Linux security module interface. A discrete-event simulator of a queue,
+checked against the formulas.
+
+** 11 Numerical analysis and numerical linear algebra / Parallel architecture, GPUs and performance engineering
+Why together: what the GPU is for, and what floating point does to the answer.
+*** Mathematics: Numerical analysis and numerical linear algebra [1/4]
+- Courses :: MIT 18.330 Introduction to Numerical Analysis, 18.335J Introduction to Numerical Methods · CMU 21-369 Numerical Methods, 21-344 Numerical Linear Algebra
+- [X] Kincaid & Cheney, /Numerical Analysis: Mathematics of Scientific Computing/ (3rd ed., 2009) [cite:@kincaidNumericalAnalysisMathematics2009]
+- [ ] Trefethen & Bau, /Numerical Linear Algebra/ (1997), the 18.335 text — missing
+- [ ] Golub & Van Loan, /Matrix Computations/ (4th ed., 2013) — missing
+- [ ] Higham, /Accuracy and Stability of Numerical Algorithms/ (2nd ed., 2002) — missing
+*** Computer science: Parallel architecture, GPUs and performance engineering [1/4]
+- Courses :: MIT 6.1060 Software Performance Engineering, 6.5900 Computer System Architecture · CMU 15-418 Parallel Computer Architecture and Programming, 18-447 Introduction to Computer Architecture
+- [X] Hennessy & Patterson, /Computer Architecture: A Quantitative Approach/ (6th ed., 2019) [cite:@hennessyComputerArchitectureQuantitative2019]
+- [ ] Hwu, Kirk & El Hajj, /Programming Massively Parallel Processors/ (4th ed., 2022) — missing
+- [ ] Pacheco & Malensek, /An Introduction to Parallel Programming/ (2nd ed., 2021) — missing
+- [ ] Gregg, /Systems Performance/ (2nd ed., 2020) — missing
+*** Lab
+C++ and CUDA. Matrix kernels on the CPU with SIMD and cache blocking, the hot loop read in
+x86-64 and ARM64 assembly, then on the GPU in CUDA and again as a Vulkan compute shader in
+GLSL, profiled at each step. Integer overflow and floating-point error made visible.
+
+** 12 Optimization / Machine learning
+Why together: training is optimization.
+*** Mathematics: Optimization [4/5]
+- Courses :: MIT 6.7210J Introduction to Mathematical Programming, 6.7220J Nonlinear Optimization · CMU 10-725 Optimization for Machine Learning (formerly Convex Optimization), 21-292 Operations Research I
+- [X] Boyd & Vandenberghe, /Convex Optimization/ (2004) [cite:@boydConvexOptimization2004]
+- [X] Nocedal & Wright, /Numerical Optimization/ (2nd ed., 2006) [cite:@nocedalNumericalOptimizationSpringer2006]
+- [X] Chvátal, /Linear Programming/ (1983) [cite:@chvatalLinearProgramming1983]
+- [X] Schrijver, /Theory of Linear and Integer Programming/ (1986) [cite:@schrijverTheoryLinearInteger1986]
+- [ ] Bertsimas & Tsitsiklis, /Introduction to Linear Optimization/ (1997), the 6.7210 text — missing
+*** Computer science: Machine learning [4/4]
+- Courses :: MIT 6.3900 Introduction to Machine Learning, 6.7900 Machine Learning · CMU 10-301/10-601 Introduction to Machine Learning, 10-701 Introduction to Machine Learning (the doctoral-level course of the same name)
+- [X] Bishop, /Pattern Recognition and Machine Learning/ (2006) [cite:@bishopPatternRecognitionMachine2006]
+- [X] Murphy, /Probabilistic Machine Learning: An Introduction/ (2022) [cite:@murphyProbabilisticMachineLearning2022]
+- [X] Hastie, Tibshirani & Friedman, /The Elements of Statistical Learning/ (2nd ed., 2009) [cite:@hastieElementsStatisticalLearning2009]
+- [X] James, Witten, Hastie & Tibshirani, /An Introduction to Statistical Learning/ (2nd ed., 2021) [cite:@jamesIntroductionStatisticalLearning2021]
+*** Lab
+Python. Each method from its derivation before the library version. Benchmark the ways the
+models fail, not only the ways they succeed, and write the result up in LaTeX as a paper
+would be.
+
+** 13 Fourier and complex analysis, signals and PDEs / Computer graphics and computer vision
+Why together: an image is a sampled signal, and rendering and diffusion are integral and
+differential equations.
+*** Mathematics: Fourier and complex analysis, signals and partial differential equations [1/5]
+- Courses :: MIT 18.103 Fourier Analysis, 18.112 Functions of a Complex Variable, 18.152 Introduction to Partial Differential Equations, 6.3000 Signal Processing · CMU 21-371 Functions of a Complex Variable
+- [X] Arrigo, /An Introduction to Partial Differential Equations/ (2018) [cite:@arrigoIntroductionPartialDifferential2018]
+- [ ] Stein & Shakarchi, /Fourier Analysis: An Introduction/ (2003) — missing
+- [ ] Ahlfors, /Complex Analysis/ (3rd ed., 1979) — missing
+- [ ] Oppenheim & Willsky, /Signals and Systems/ (2nd ed., 1997) — missing
+- [ ] Strauss, /Partial Differential Equations: An Introduction/ (2nd ed., 2008) — missing
+*** Computer science: Computer graphics and computer vision [3/5]
+- Courses :: MIT 6.4400 Computer Graphics, 6.8300 Advances in Computer Vision · CMU 15-362 Computer Graphics, 16-385 Computer Vision
+- [X] Szeliski, /Computer Vision: Algorithms and Applications/ (2nd ed., 2022) [cite:@szeliskiComputerVisionAlgorithms2022]
+- [X] Pharr, Jakob & Humphreys, /Physically Based Rendering/ (4th ed., 2023) [cite:@pharrPhysicallyBasedRendering2023]
+- [X] Blanco, /Vulkan Guide/ [cite:@blancoVulkanGuide2026]
+- [ ] Marschner & Shirley, /Fundamentals of Computer Graphics/ (5th ed., 2021) — missing
+- [ ] Torralba, Isola & Freeman, /Foundations of Computer Vision/ (2024), the 6.8300 text — missing (free online)
+*** Lab
+C++ with Vulkan and GLSL: a renderer from an empty window up, then a synthetic dataset
+rendered with its ground truth and a model trained on it. Swift with Metal and RealityKit
+on visionOS for the same scene.
+
+** 14 Abstract algebra / Functional programming
+Why together: a type class is an algebraic structure with its laws, and a fold is a
+homomorphism.
+*** Mathematics: Abstract algebra [1/3]
+- Courses :: MIT 18.701 and 18.702 Algebra I and II · CMU 21-373 Algebraic Structures
+- [X] Judson, /Abstract Algebra: Theory and Applications/ (2015) [cite:@judsonAbstractAlgebraTheory2015]
+- [ ] Artin, /Algebra/ (2nd ed., 2011), the 18.701 text — missing
+- [ ] Dummit & Foote, /Abstract Algebra/ (3rd ed., 2004) — missing
+*** Computer science: Functional programming [1/4]
+- Courses :: CMU 15-150 Principles of Functional Programming · MIT has no current equivalent
+- [X] Allen & Moronuki, /Haskell Programming from First Principles/ (2016) [cite:@allenHaskellProgrammingFirst2016]
+- [ ] Hutton, /Programming in Haskell/ (2nd ed., 2016) — missing
+- [ ] Bird, /Thinking Functionally with Haskell/ (2014) — missing
+- [ ] Okasaki, /Purely Functional Data Structures/ (1998) — missing
+*** Lab
+Haskell. Write the standard list and tree functions and prove their laws by induction on
+paper, then state the same laws as QuickCheck properties. Nix as a second functional
+language, lazy and untyped: a derivation for the lab's own toolchain. First exercises in
+Lean 4: the same inductions, machine-checked.
+
+** 15 Combinatorics and graph theory / Compilers
 Why together: a compiler is graph work: control flow, dominators, call graphs and
 dependency order.
 *** Mathematics: Combinatorics and graph theory [1/5]
@@ -254,108 +452,7 @@ Rust. A compiler for a small language down to ARM64. Then inside rustc: read HIR
 and write a lint as a compiler pass. Incremental parsing and memoized recomputation
 (tree-sitter, salsa). Build graphs, dependency closure and reproducible builds in Nix.
 
-** 10 Abstract algebra and number theory / Computer security and cryptography
-Why together: the primitives live in groups and finite fields.
-*** Mathematics: Abstract algebra and number theory [1/4]
-- Courses :: MIT 18.701 and 18.702 Algebra I and II, 18.781 Theory of Numbers · CMU 21-373 Algebraic Structures, 21-441 Number Theory
-- [X] Judson, /Abstract Algebra: Theory and Applications/ (2015) [cite:@judsonAbstractAlgebraTheory2015]
-- [ ] Artin, /Algebra/ (2nd ed., 2011), the 18.701 text — missing
-- [ ] Dummit & Foote, /Abstract Algebra/ (3rd ed., 2004) — missing
-- [ ] Shoup, /A Computational Introduction to Number Theory and Algebra/ (2nd ed., 2008) — missing (free online)
-*** Computer science: Computer security and cryptography [5/6]
-- Courses :: MIT 6.1600 Foundations of Computer Security, 6.5660 Computer Systems Security · CMU 15-330 Introduction to Computer Security, 15-356 Introduction to Cryptography
-- [X] Anderson, /Security Engineering/ (2nd ed., 2008; the 3rd ed. of 2020 is current) [cite:@andersonSecurityEngineeringGuide2008]
-- [X] Aumasson, /Serious Cryptography/ (1st ed., 2017) [cite:@aumassonSeriousCryptographyPractical2017]
-- [X] Ferguson, Schneier & Kohno, /Cryptography Engineering/ (2010) [cite:@fergusonCryptographyEngineeringDesign2010]
-- [X] Erickson, /Hacking: The Art of Exploitation/ (2nd ed., 2008) [cite:@ericksonHackingArtExploitation2008]
-- [X] Andriesse, /Practical Binary Analysis/ (2018) [cite:@andriessePracticalBinaryAnalysis2018]
-- [ ] Katz & Lindell, /Introduction to Modern Cryptography/ (3rd ed., 2020) — missing
-*** Lab
-C and assembly on x86-64 and ARM64: stack and heap corruption through to return-oriented
-programming, then the same bugs caught by AddressSanitizer and Miri. In Rust, implement
-SHA-256 and Ed25519 verification from their specifications against the published vectors.
-
-** 11 Stochastic processes, queueing and simulation / Operating systems and networks
-Why together: schedulers, buffers and links are queues.
-*** Mathematics: Stochastic processes, queueing and simulation [3/6]
-- Courses :: MIT 6.7710 Discrete Stochastic Processes, 18.615 Introduction to Stochastic Processes · CMU 36-410 Introduction to Probability Modeling, 21-326 Markov Chains: Theory, Simulation and Applications, 15-857 Analytical Performance Modeling and Design of Computer Systems
-- [X] Durrett, /Essentials of Stochastic Processes/ (3rd ed., 2016) [cite:@durrettEssentialsStochasticProcesses2016]
-- [X] Robert & Casella, /Monte Carlo Statistical Methods/ (2nd ed., 2004) [cite:@robertMonteCarloStatistical2010]
-- [X] Tay, /Analytical Performance Modeling for Computer Systems/ (3rd ed., 2018) [cite:@tayAnalyticalPerformanceModeling2018]
-- [ ] Gallager, /Stochastic Processes: Theory for Applications/ (2013) — missing
-- [ ] Norris, /Markov Chains/ (1997) — missing
-- [ ] Harchol-Balter, /Performance Modeling and Design of Computer Systems/ (2013), the 15-857 text — missing
-*** Computer science: Operating systems and networks [3/5]
-- Courses :: MIT 6.1810 Operating System Engineering, 6.1800 Computer Systems Engineering · CMU 15-410 Operating System Design and Implementation, 15-441 Networking and the Internet
-- [X] Arpaci-Dusseau & Arpaci-Dusseau, /Operating Systems: Three Easy Pieces/ (2019) [cite:@arpaci-dusseauOperatingSystemsThree2019]
-- [X] Kerrisk, /The Linux Programming Interface/ (2010) [cite:@kerriskLinuxProgrammingInterface2010]
-- [X] Kurose & Ross, /Computer Networking: A Top-Down Approach/ (8th ed., 2020) [cite:@kuroseComputerNetworkingTopDown2020]
-- [ ] Cox, Kaashoek & Morris, /xv6: A Simple, Unix-like Teaching Operating System/, the 6.1810 text — missing (free online)
-- [ ] Saltzer & Kaashoek, /Principles of Computer System Design/ (2009), the 6.1800 text — missing
-*** Lab
-C and Rust. The xv6 labs. A process sandbox built from nothing with namespaces, Landlock
-and seccomp. A kernel hook in eBPF on the Linux security module interface. A discrete-event
-simulator of a queue, checked against the formulas.
-
-** 12 Numerical analysis and numerical linear algebra / Parallel architecture, GPUs and performance engineering
-Why together: what the GPU is for, and what floating point does to the answer.
-*** Mathematics: Numerical analysis and numerical linear algebra [1/4]
-- Courses :: MIT 18.330 Introduction to Numerical Analysis, 18.335J Introduction to Numerical Methods · CMU 21-369 Numerical Methods, 21-344 Numerical Linear Algebra
-- [X] Kincaid & Cheney, /Numerical Analysis: Mathematics of Scientific Computing/ (3rd ed., 2009) [cite:@kincaidNumericalAnalysisMathematics2009]
-- [ ] Trefethen & Bau, /Numerical Linear Algebra/ (1997), the 18.335 text — missing
-- [ ] Golub & Van Loan, /Matrix Computations/ (4th ed., 2013) — missing
-- [ ] Higham, /Accuracy and Stability of Numerical Algorithms/ (2nd ed., 2002) — missing
-*** Computer science: Parallel architecture, GPUs and performance engineering [1/4]
-- Courses :: MIT 6.1060 Software Performance Engineering, 6.5900 Computer System Architecture · CMU 15-418 Parallel Computer Architecture and Programming, 18-447 Introduction to Computer Architecture
-- [X] Hennessy & Patterson, /Computer Architecture: A Quantitative Approach/ (6th ed., 2019) [cite:@hennessyComputerArchitectureQuantitative2019]
-- [ ] Hwu, Kirk & El Hajj, /Programming Massively Parallel Processors/ (4th ed., 2022) — missing
-- [ ] Pacheco & Malensek, /An Introduction to Parallel Programming/ (2nd ed., 2021) — missing
-- [ ] Gregg, /Systems Performance/ (2nd ed., 2020) — missing
-*** Lab
-C++ and CUDA. Matrix kernels on the CPU with SIMD and cache blocking, then on the GPU,
-profiled at each step. Integer overflow and floating-point error made visible.
-
-** 13 Optimization / Machine learning
-Why together: training is optimization.
-*** Mathematics: Optimization [4/5]
-- Courses :: MIT 6.7210J Introduction to Mathematical Programming, 6.7220J Nonlinear Optimization · CMU 10-725 Optimization for Machine Learning (formerly Convex Optimization), 21-292 Operations Research I
-- [X] Boyd & Vandenberghe, /Convex Optimization/ (2004) [cite:@boydConvexOptimization2004]
-- [X] Nocedal & Wright, /Numerical Optimization/ (2nd ed., 2006) [cite:@nocedalNumericalOptimizationSpringer2006]
-- [X] Chvátal, /Linear Programming/ (1983) [cite:@chvatalLinearProgramming1983]
-- [X] Schrijver, /Theory of Linear and Integer Programming/ (1986) [cite:@schrijverTheoryLinearInteger1986]
-- [ ] Bertsimas & Tsitsiklis, /Introduction to Linear Optimization/ (1997), the 6.7210 text — missing
-*** Computer science: Machine learning [4/4]
-- Courses :: MIT 6.3900 Introduction to Machine Learning, 6.7900 Machine Learning · CMU 10-301/10-601 Introduction to Machine Learning, 10-701 Introduction to Machine Learning (the doctoral-level course of the same name)
-- [X] Bishop, /Pattern Recognition and Machine Learning/ (2006) [cite:@bishopPatternRecognitionMachine2006]
-- [X] Murphy, /Probabilistic Machine Learning: An Introduction/ (2022) [cite:@murphyProbabilisticMachineLearning2022]
-- [X] Hastie, Tibshirani & Friedman, /The Elements of Statistical Learning/ (2nd ed., 2009) [cite:@hastieElementsStatisticalLearning2009]
-- [X] James, Witten, Hastie & Tibshirani, /An Introduction to Statistical Learning/ (2nd ed., 2021) [cite:@jamesIntroductionStatisticalLearning2021]
-*** Lab
-Python. Each method from its derivation before the library version. Benchmark the ways the
-models fail, not only the ways they succeed.
-
-** 14 Fourier and complex analysis, signals and PDEs / Computer graphics and computer vision
-Why together: an image is a sampled signal, and rendering and diffusion are integral and
-differential equations.
-*** Mathematics: Fourier and complex analysis, signals and partial differential equations [1/5]
-- Courses :: MIT 18.103 Fourier Analysis, 18.112 Functions of a Complex Variable, 18.152 Introduction to Partial Differential Equations, 6.3000 Signal Processing · CMU 21-371 Functions of a Complex Variable
-- [X] Arrigo, /An Introduction to Partial Differential Equations/ (2018) [cite:@arrigoIntroductionPartialDifferential2018]
-- [ ] Stein & Shakarchi, /Fourier Analysis: An Introduction/ (2003) — missing
-- [ ] Ahlfors, /Complex Analysis/ (3rd ed., 1979) — missing
-- [ ] Oppenheim & Willsky, /Signals and Systems/ (2nd ed., 1997) — missing
-- [ ] Strauss, /Partial Differential Equations: An Introduction/ (2nd ed., 2008) — missing
-*** Computer science: Computer graphics and computer vision [3/5]
-- Courses :: MIT 6.4400 Computer Graphics, 6.8300 Advances in Computer Vision · CMU 15-362 Computer Graphics, 16-385 Computer Vision
-- [X] Szeliski, /Computer Vision: Algorithms and Applications/ (2nd ed., 2022) [cite:@szeliskiComputerVisionAlgorithms2022]
-- [X] Pharr, Jakob & Humphreys, /Physically Based Rendering/ (4th ed., 2023) [cite:@pharrPhysicallyBasedRendering2023]
-- [X] Blanco, /Vulkan Guide/ [cite:@blancoVulkanGuide2026]
-- [ ] Marschner & Shirley, /Fundamentals of Computer Graphics/ (5th ed., 2021) — missing
-- [ ] Torralba, Isola & Freeman, /Foundations of Computer Vision/ (2024), the 6.8300 text — missing (free online)
-*** Lab
-C++ with Vulkan and GLSL: a renderer from an empty window up. Metal and RealityKit on
-visionOS for the same scene.
-
-** 15 Mathematical statistics and sampling / Software testing and dynamic analysis
+** 16 Mathematical statistics and sampling / Software testing and dynamic analysis
 Why together: a test run is a sample, and what a clean run licenses is a statistics
 question.
 *** Mathematics: Mathematical statistics and sampling [2/6]
@@ -378,7 +475,7 @@ fuzzing, mutation testing with cargo-mutants, the sanitizers, Miri, and a test r
 isolates each test in its own process. For every clean run, compute the exact bound it
 licenses.
 
-** 16 Order and lattice theory / Program analysis and abstract interpretation
+** 17 Order and lattice theory / Program analysis and abstract interpretation
 Why together: a static analysis is a fixpoint computed in a lattice.
 *** Mathematics: Order and lattice theory [0/4]
 - Courses :: Neither school has a dedicated course. It is taught inside CMU 15-812 and 17-355 and MIT 6.5110; the books carry it.
@@ -402,8 +499,8 @@ panic-freedom sweep.
 The first graduate years, to qualifying-exam level. Each mathematics subject here is the
 theory under the computer science subject beside it.
 
-** 17 Lambda calculus and type theory / Type systems
-Needs 2 and 7. Why together: propositions are types and proofs are programs.
+** 18 Lambda calculus and type theory / Type systems
+Needs 7 and 14. Why together: propositions are types and proofs are programs.
 *** Mathematics: Lambda calculus and type theory [0/4]
 - Courses :: CMU 15-317 Constructive Logic · MIT has no dedicated subject
 - [ ] Barendregt, /The Lambda Calculus: Its Syntax and Semantics/ (rev. ed., 1984) — missing
@@ -421,8 +518,8 @@ Haskell and Rust. Type checkers in sequence: simply typed, polymorphic, Hindley-
 inference, bidirectional. In Rust, the idioms that make illegal states unwritable: newtypes
 with one refusing constructor, sealed traits, typestate. Scala for a second type system.
 
-** 18 Category theory / Semantics of programming languages
-Needs 10, 16 and 17. Why together: denotational models, data types and effects are
+** 19 Category theory / Semantics of programming languages
+Needs 14, 17 and 18. Why together: denotational models, data types and effects are
 categorical constructions.
 *** Mathematics: Category theory [0/4]
 - Courses :: CMU 80-413 Category Theory · MIT's only subject with the name is 1.144J Applied Category Theory for Engineering Design
@@ -441,7 +538,7 @@ Haskell, Scala and Elixir. A language given three ways (small-step, big-step, de
 with the agreement proved. Effects as monads and as algebraic effects; optics. Supervision
 and message passing on the BEAM.
 
-** 19 Computability and incompleteness / Computational complexity
+** 20 Computability and incompleteness / Computational complexity
 Needs 7. Why together: what cannot be decided, then what it costs when it can.
 *** Mathematics: Computability and incompleteness [0/4]
 - Courses :: MIT 18.515 Mathematical Logic · CMU 80-311 Undecidability and Incompleteness
@@ -455,10 +552,10 @@ Needs 7. Why together: what cannot be decided, then what it costs when it can.
 - [ ] Papadimitriou, /Computational Complexity/ (1994) — missing
 - [ ] Garey & Johnson, /Computers and Intractability/ (1979) — missing
 *** Lab
-Reductions written out in full and checked in Lean 4. A real problem encoded to SAT and
-handed to a solver, with the encoding proved faithful.
+Reductions written out in full in LaTeX and checked in Lean 4. A real problem encoded to
+SAT and handed to a solver, with the encoding proved faithful.
 
-** 20 Measure theory, functional analysis and probability / Randomized and approximation algorithms
+** 21 Measure theory, functional analysis and probability / Randomized and approximation algorithms
 Needs 6 and 8. Why together: the same concentration and martingale tools, proved on one
 side and used on the other.
 *** Mathematics: Measure theory, functional analysis and probability [0/5]
@@ -479,8 +576,8 @@ side and used on the other.
 Rust. Membership filters, sketches and skip lists, each with its error rate measured
 against its bound.
 
-** 21 Dynamic programming, stochastic control and games / Deep learning, language models and agents
-Needs 6, 11 and 13. Why together: an agent is a policy in a decision process, and
+** 22 Dynamic programming, stochastic control and games / Deep learning, language models and agents
+Needs 6, 10 and 12. Why together: an agent is a policy in a decision process, and
 reinforcement learning is approximate dynamic programming.
 *** Mathematics: Dynamic programming, stochastic control and games [1/5]
 - Courses :: MIT 6.7940 Dynamic Programming and Reinforcement Learning · CMU 10-703 Deep Reinforcement Learning and Control
@@ -497,12 +594,13 @@ reinforcement learning is approximate dynamic programming.
 - [ ] Jurafsky & Martin, /Speech and Language Processing/ (3rd ed. draft) — missing (free online)
 - [ ] Manning, Raghavan & Schütze, /Introduction to Information Retrieval/ (2008) — missing (free online)
 *** Lab
-Python. Tabular methods before deep ones. A retrieval stack with embeddings and a nearest
--neighbour index. An agent loop whose every tool call passes through a gate that can refuse
-it and records what it decided.
+Python. Tabular methods before deep ones. One layer's forward and backward pass written as
+CUDA kernels. A retrieval stack with embeddings and a nearest-neighbour index. An agent
+loop whose every tool call passes through a gate that can refuse it and records what it
+decided.
 
-** 22 Finite model theory / Databases and Datalog
-Needs 7 and 9. Why together: a query is a formula, and Datalog is fixpoint logic over
+** 23 Finite model theory / Databases and Datalog
+Needs 7 and 15. Why together: a query is a formula, and Datalog is fixpoint logic over
 finite structures.
 *** Mathematics: Finite model theory and descriptive complexity [0/3]
 - Courses :: Neither school has a dedicated course; CMU 21-603 Model Theory I is the nearest. The books carry it.
@@ -523,7 +621,7 @@ analysis written in it. A write-ahead log with crash recovery. An append-only ev
 with derived views rebuilt from it, and a table that answers as-of queries on two time
 axes.
 
-** 23 Dynamical systems and control theory / Embedded, real-time and cyber-physical systems
+** 24 Dynamical systems and control theory / Embedded, real-time and cyber-physical systems
 Needs 4, 5 and 8. Why together: a stability proof and a deadline are the two halves of a
 control loop that runs on a computer.
 *** Mathematics: Dynamical systems and control theory [0/6]
@@ -542,12 +640,12 @@ control loop that runs on a computer.
 - [ ] Burns & Wellings, /Real-Time Systems and Programming Languages/ (4th ed., 2009) — missing
 - [ ] Hellerstein, Diao, Parekh & Tilbury, /Feedback Control of Computing Systems/ (2004) — missing
 *** Lab
-Ada, with SPARK contracts, on a microcontroller. The same control loop in Rust with no
-standard library and no heap. Measure worst-case execution time. Prove a hybrid system safe
-in KeYmaera X.
+Ada, with SPARK contracts, on a microcontroller. The same control loop in Rust and in Zig
+with no standard library and no heap. Measure worst-case execution time. Prove a hybrid
+system safe in KeYmaera X.
 
-** 24 Temporal and modal logic / Model checking, specification and runtime verification
-Needs 7 and 16. Why together: the properties are temporal formulas, and checking them is
+** 25 Temporal and modal logic / Model checking, specification and runtime verification
+Needs 7 and 17. Why together: the properties are temporal formulas, and checking them is
 the algorithm.
 *** Mathematics: Temporal and modal logic [0/4]
 - Courses :: Neither school has a dedicated course; CMU 80-315 Logics for Knowledge and Belief, an introduction to modal logic, is the nearest. It is otherwise taught inside the verification courses opposite.
@@ -570,11 +668,11 @@ prefix.
 * Phase IV: doctoral, the assurance stack
 
 Research level. Each pairing is one layer of a system that is verified rather than tested.
-Pairing 31 is the README's learned components, and pairing 33 is the room the software
-runs in.
+The last two are where the three strands meet: learned components that can be assured
+(33), and the certification of the systems they enter (34).
 
-** 25 Model theory and decidable theories / Deductive verification and SMT
-Needs 7, 17 and 24. Why together: a verifier turns a program into formulas, and which
+** 26 Model theory and decidable theories / Deductive verification and SMT
+Needs 7, 18 and 25. Why together: a verifier turns a program into formulas, and which
 formulas a solver can decide is model theory.
 *** Mathematics: Model theory and decidable theories [0/3]
 - Courses :: CMU 21-603 Model Theory I · MIT 18.515 Mathematical Logic
@@ -595,8 +693,8 @@ Verus, with Creusot and Dafny for comparison: contracts, loop invariants and ter
 measures discharged by a solver, for all inputs. Drive the solver directly in SMT-LIB to
 see where it stops deciding. Refinement types for Rust with Flux.
 
-** 26 Proof theory and substructural logics / Ownership: linear types, separation logic and Rust semantics
-Needs 16 and 17. Why together: Rust's ownership is affine logic, and the proofs its
+** 27 Proof theory and substructural logics / Ownership: linear types, separation logic and Rust semantics
+Needs 17 and 18. Why together: Rust's ownership is affine logic, and the proofs its
 =unsafe= blocks owe are separation logic.
 *** Mathematics: Proof theory and substructural logics [0/5]
 - Courses :: CMU 15-836 Substructural Logics · MIT has no dedicated subject
@@ -617,8 +715,8 @@ Rust. =unsafe= code with its invariant written down, run under Miri with both al
 models. Authority as a value that can be moved but not copied, attenuated but not widened.
 A small RustBelt-style proof in Iris.
 
-** 27 Dependent type theory / Interactive theorem proving and verified systems
-Needs 17 and 18. Why together: the logic of the proof assistant, and the proof assistant.
+** 28 Dependent type theory / Interactive theorem proving and verified systems
+Needs 18 and 19. Why together: the logic of the proof assistant, and the proof assistant.
 *** Mathematics: Dependent type theory [0/4]
 - Courses :: CMU 21-321 Interactive Theorem Proving, 80-715 Seminar on Homotopy Type Theory · MIT has no dedicated subject
 - [ ] Nederpelt & Geuvers, /Type Theory and Formal Proof: An Introduction/ (2014) — missing
@@ -638,11 +736,11 @@ Lean 4. Formalize results from the earlier pairings. Translate Rust into Lean wi
 and prove it there. Read the seL4 and CompCert proofs as worked examples of the whole
 tower.
 
-** 28 Topology / Concurrency and distributed computing
-Needs 8, 11 and 24. Why together: the thinnest link of the later phases. Topology is here
+** 29 Topology / Concurrency and distributed computing
+Needs 8, 10 and 25. Why together: the thinnest link of the later phases. Topology is here
 because a PhD-level mathematics curriculum needs it. The bridge is narrow but real: what an
 asynchronous system can compute is a statement about simplicial complexes, and the Scott
-topology underlies the domains of pairing 18.
+topology underlies the domains of pairing 19.
 *** Mathematics: Topology [0/4]
 - Courses :: MIT 18.901 Introduction to Topology, 18.905 Algebraic Topology I · CMU 21-651 General Topology
 - [ ] Munkres, /Topology/ (2nd ed., 2000), the 18.901 text — missing
@@ -661,10 +759,11 @@ topology underlies the domains of pairing 18.
 *** Lab
 Rust and C++. Lock-free structures checked over every interleaving with loom and raced
 under ThreadSanitizer; each relaxed ordering justified by a litmus test. The Raft labs of
-6.5840. Convergent replicated data types. The weak-memory papers read against the code.
+6.5840, each protocol specified in TLA+ before it is written. Supervised actors in Elixir.
+Convergent replicated data types. The weak-memory papers read against the code.
 
-** 29 Elliptic curves, lattices and algebraic number theory / Cryptographic foundations and tamper-evident logs
-Needs 10 and 19. Why together: the signature, the key exchange and the post-quantum
+** 30 Elliptic curves, lattices and algebraic number theory / Cryptographic foundations and tamper-evident logs
+Needs 9, 14 and 20. Why together: the signature, the key exchange and the post-quantum
 encapsulation are these objects.
 *** Mathematics: Elliptic curves, lattices and algebraic number theory [0/4]
 - Courses :: MIT 18.783 Elliptic Curves, 18.785 Number Theory I · CMU 21-441 Number Theory
@@ -684,8 +783,8 @@ proofs. Canonical encoding and domain-separated hashing. An envelope that wraps 
 under both X25519 and ML-KEM. Read the standards alongside: FIPS 180-4, FIPS 203, RFC 8032,
 RFC 7748, RFC 8949, RFC 9162.
 
-** 30 Information theory / Protection: reference monitors, capabilities, information flow and privacy
-Needs 6, 10 and 16. Why together: leakage, guessing and privacy loss are measured in
+** 31 Information theory / Protection: reference monitors, capabilities, information flow and privacy
+Needs 6, 9 and 17. Why together: leakage, guessing and privacy loss are measured in
 entropy and divergence.
 *** Mathematics: Information theory [0/3]
 - Courses :: MIT 6.7480 Information Theory: From Coding to Learning · CMU 18-753 Information Theory Measures for Artificial and Natural Intelligence Systems (last run in spring 2024)
@@ -702,12 +801,32 @@ entropy and divergence.
 - [ ] Alvim, Chatzikokolakis, McIver, Morgan, Palamidessi & Smith, /The Science of Quantitative Information Flow/ (2020) — missing
 *** Lab
 Rust. A reference monitor in miniature: one closed list of effects, deny by default, a
-total decision function, a record written before the effect. A taint analysis that proves
-untrusted input cannot reach a sink unadmitted. A disclosure budget kept per subject. The
-founding papers read alongside: Anderson 1972, Saltzer and Schroeder 1975, Denning 1976.
+decision function proved total in Verus, a record written before the effect. A taint
+analysis that proves untrusted input cannot reach a sink unadmitted. A disclosure budget
+kept per subject. The founding papers read alongside: Anderson 1972, Saltzer and Schroeder
+1975, Denning 1976.
 
-** 31 High-dimensional probability and learning theory / Assurance of learned components
-Needs 13, 15 and 20. Why together: every guarantee about a learned component is a
+** 32 Differential geometry and Lie groups / Geometric vision and spatial computing
+Needs 4, 5 and 13. Why together: a pose is a point on a Lie group. This pairing is here
+for the README's spatial computing theme.
+*** Mathematics: Differential geometry and Lie groups [0/3]
+- Courses :: MIT 18.950 Differential Geometry, 18.101 Analysis and Manifolds · CMU 21-360 Differential Geometry of Curves and Surfaces, 21-759 Differential Geometry
+- [ ] do Carmo, /Differential Geometry of Curves and Surfaces/ (2nd ed., 2016) — missing
+- [ ] Lee, /Introduction to Smooth Manifolds/ (2nd ed., 2012) — missing
+- [ ] Stillwell, /Naive Lie Theory/ (2008) — missing
+*** Computer science: Geometric vision and spatial computing [1/5]
+- Courses :: MIT 6.8300 Advances in Computer Vision · CMU 16-720 Computer Vision, 16-833 Robot Localization and Mapping
+- [X] Correll, Hayes, Heckman & Roncone, /Introduction to Autonomous Robots/ (2021) [cite:@correllIntroductionAutonomousRobots2021]
+- [ ] Hartley & Zisserman, /Multiple View Geometry in Computer Vision/ (2nd ed., 2004) — missing
+- [ ] Barfoot, /State Estimation for Robotics/ (2nd ed., 2024) — missing (free online)
+- [ ] Ma, Soatto, Košecká & Sastry, /An Invitation to 3-D Vision/ (2004) — missing
+- [ ] Akenine-Möller, Haines & Hoffman, /Real-Time Rendering/ (4th ed., 2018) — missing
+*** Lab
+Swift and C++ on visionOS with ARKit, RealityKit and Metal. Visual-inertial odometry
+written out, then compared with what the platform reports.
+
+** 33 High-dimensional probability and learning theory / Assurance of learned components
+Needs 12, 16 and 21. Why together: every guarantee about a learned component is a
 concentration bound.
 *** Mathematics: High-dimensional probability and statistical learning theory [2/5]
 - Courses :: MIT 18.656J Mathematical Statistics: a Non-Asymptotic Approach, 6.7910J Statistical Learning Theory and Applications · CMU 10-716 Advanced Machine Learning: Theory and Methods
@@ -726,10 +845,10 @@ concentration bound.
 *** Lab
 Python and Rust. Verify a small network against a stated property. Distribution-free
 prediction sets. An evaluation harness with a sealed test set, where a result counts only
-if it replays.
+if it replays. The findings written up in LaTeX.
 
-** 32 Reliability theory and risk analysis / Safety-critical software engineering and certification
-Needs 11, 15 and 23. Why together: an integrity level is a failure-rate target.
+** 34 Reliability theory and risk analysis / Safety-critical software engineering and certification
+Needs 10, 16 and 24. Why together: an integrity level is a failure-rate target.
 *** Mathematics: Reliability theory and risk analysis [0/4]
 - Courses :: Neither mathematics department teaches it. MIT 16.863J System Safety Concepts is the nearest subject.
 - [ ] Rausand, Barros & Høyland, /System Reliability Theory/ (3rd ed., 2020) — missing
@@ -744,117 +863,97 @@ Needs 11, 15 and 23. Why together: an integrity level is a failure-rate target.
 - [ ] Knight, /Fundamentals of Dependable Computing for Software Engineers/ (2012) — missing
 - [ ] McCormick & Chapin, /Building High Integrity Applications with SPARK/ (2015) — missing
 *** Lab
-One small component taken through a certification-shaped life: requirements, hazards,
-tests traced to both, structural coverage, a safety case. Build it with a qualified
-toolchain. Audit it against MISRA and the Power of Ten. The standards read alongside:
-DO-178C with DO-330 and DO-333, ISO 26262, IEC 61508.
-
-** 33 Differential geometry and Lie groups / Geometric vision and spatial computing
-Needs 4, 5 and 14. Why together: a pose is a point on a Lie group. This pairing is here
-for the README's spatial computing theme.
-*** Mathematics: Differential geometry and Lie groups [0/3]
-- Courses :: MIT 18.950 Differential Geometry, 18.101 Analysis and Manifolds · CMU 21-360 Differential Geometry of Curves and Surfaces, 21-759 Differential Geometry
-- [ ] do Carmo, /Differential Geometry of Curves and Surfaces/ (2nd ed., 2016) — missing
-- [ ] Lee, /Introduction to Smooth Manifolds/ (2nd ed., 2012) — missing
-- [ ] Stillwell, /Naive Lie Theory/ (2008) — missing
-*** Computer science: Geometric vision and spatial computing [1/5]
-- Courses :: MIT 6.8300 Advances in Computer Vision · CMU 16-720 Computer Vision, 16-833 Robot Localization and Mapping
-- [X] Correll, Hayes, Heckman & Roncone, /Introduction to Autonomous Robots/ (2021) [cite:@correllIntroductionAutonomousRobots2021]
-- [ ] Hartley & Zisserman, /Multiple View Geometry in Computer Vision/ (2nd ed., 2004) — missing
-- [ ] Barfoot, /State Estimation for Robotics/ (2nd ed., 2024) — missing (free online)
-- [ ] Ma, Soatto, Košecká & Sastry, /An Invitation to 3-D Vision/ (2004) — missing
-- [ ] Akenine-Möller, Haines & Hoffman, /Real-Time Rendering/ (4th ed., 2018) — missing
-*** Lab
-Swift and C++ on visionOS with ARKit, RealityKit and Metal. Visual-inertial odometry
-written out, then compared with what the platform reports.
+Rust and Ada. One small component taken through a certification-shaped life: requirements,
+hazards, tests traced to both, structural coverage, a safety case. Build it in Rust with a
+qualified toolchain and again in SPARK. Audit both against MISRA and the Power of Ten. The
+standards read alongside: DO-178C with DO-330 and DO-333, ISO 26262, IEC 61508.
 
 * Gaps, and where they were filled
 
 ** In the README
 - Physics and astronomy is a theme with no place in a mathematics and computer science
-  curriculum. It wants its own track; pairings 5, 14 and 33 are the mathematics it would
+  curriculum. It wants its own track; pairings 5, 13 and 32 are the mathematics it would
   start from.
-- Spatial computing has pairing 14 and pairing 33.
-- GPU compute has pairing 12; exploitation has pairing 10; interview practice starts at 1
+- Spatial computing has pairing 13 and pairing 32.
+- GPU compute has pairing 11; exploitation has pairing 9; interview practice starts at 1
   and is named at 6.
 - Discipline and training, and entrepreneurship, are not subjects.
 
 ** Beyond the README
 What a degree at either school requires and the README does not name: the calculus
-sequence (3, 5), real analysis (8), measure theory and functional analysis (20), complex
-analysis (14), topology (28), differential geometry (33), numerical analysis (12), and on
-the other side software construction (5), networks (11), computer architecture (4, 12)
-and databases (22).
+sequence (3, 5), real analysis (8), measure theory and functional analysis (21), complex
+analysis (13), topology (29), differential geometry (32), numerical analysis (11), and on
+the other side software construction (5), networks (10), computer architecture (4, 11)
+and databases (23).
 
 ** Left out on purpose
 - Human-computer interaction and cognitive science. It is neither mathematics nor needed
   by anything else here.
 - Quantum computing. The library holds six books on it; nothing here calls for them.
-- Algebraic geometry, and algebraic topology beyond what pairing 28 needs.
+- Algebraic geometry, and algebraic topology beyond what pairing 29 needs.
 
 * Missing from the library
-A snapshot of the unchecked boxes above. Of 305 books listed, 88 are in the library and 217
-are missing; 51 of the missing are free online. The number in front of each is its pairing.
+A snapshot of the unchecked boxes above. Of 312 books listed, 91 are in the library and 221
+are missing; 52 of the missing are free online. The number in front of each is its pairing.
 
-** Free online (51)
-- 01 · Felleisen, Findler, Flatt & Krishnamurthi, /How to Design Programs/ (2nd ed., 2018)
+** Free online (52)
+- 01 · Downey, /Think Python/ (3rd ed., 2024)
 - 02 · Lehman, Leighton & Meyer, /Mathematics for Computer Science/ (2018 revision), the 6.1200 text
 - 02 · Newstead, /An Infinite Descent into Pure Mathematics/, the CMU 21-127 text
+- 02 · DeNero, /Composing Programs/
 - 02 · Abelson & Sussman, /Structure and Interpretation of Computer Programs/ (2nd ed., 1996)
 - 04 · Axler, /Linear Algebra Done Right/ (4th ed., 2024), the 18.700 text
 - 06 · Acar & Blelloch, /Algorithms: Parallel and Sequential/, the 15-210 text
-- 09 · Nystrom, /Crafting Interpreters/ (2021)
-- 10 · Shoup, /A Computational Introduction to Number Theory and Algebra/ (2nd ed., 2008)
-- 11 · Cox, Kaashoek & Morris, /xv6: A Simple, Unix-like Teaching Operating System/, the 6.1810 text
-- 14 · Torralba, Isola & Freeman, /Foundations of Computer Vision/ (2024), the 6.8300 text
-- 15 · Zeller, Gopinath, Böhme, Fraser & Holler, /The Fuzzing Book/
-- 16 · Møller & Schwartzbach, /Static Program Analysis/
-- 17 · Girard, Lafont & Taylor, /Proofs and Types/ (1989)
-- 17 · Pierce et al., /Software Foundations/, Volumes 1 and 2
-- 18 · Riehl, /Category Theory in Context/ (2016)
-- 20 · Durrett, /Probability: Theory and Examples/ (5th ed., 2019)
-- 21 · Osborne & Rubinstein, /A Course in Game Theory/ (1994)
-- 21 · Lattimore & Szepesvári, /Bandit Algorithms/ (2020)
-- 21 · Sutton & Barto, /Reinforcement Learning: An Introduction/ (2nd ed., 2018)
-- 21 · Jurafsky & Martin, /Speech and Language Processing/ (3rd ed. draft)
-- 21 · Manning, Raghavan & Schütze, /Introduction to Information Retrieval/ (2008)
-- 22 · Abiteboul, Hull & Vianu, /Foundations of Databases/ (1995)
-- 22 · Snodgrass, /Developing Time-Oriented Database Applications in SQL/ (1999)
-- 23 · Åström & Murray, /Feedback Systems: An Introduction for Scientists and Engineers/ (2nd ed., 2021)
-- 23 · Lee & Seshia, /Introduction to Embedded Systems: A Cyber-Physical Systems Approach/ (2nd ed., 2017)
-- 24 · Lamport, /Specifying Systems/ (2002)
-- 25 · Chlipala, /Formal Reasoning About Programs/, the 6.5120 text
-- 25 · Jhala & Vazou, /Refinement Types: A Tutorial/ (2021)
-- 26 · Charguéraud, /Separation Logic Foundations/ (Software Foundations, Volume 6)
-- 26 · Birkedal & Bizjak, /Lecture Notes on Iris: Higher-Order Concurrent Separation Logic/
-- 26 · Jung, /Understanding and Evolving the Rust Programming Language/ (PhD thesis, 2020)
-- 26 · /The Rustonomicon/
-- 27 · Nordström, Petersson & Smith, /Programming in Martin-Löf's Type Theory/ (1990)
-- 27 · The Univalent Foundations Program, /Homotopy Type Theory: Univalent Foundations of Mathematics/ (2013)
-- 27 · Avigad, de Moura, Kong & Ullrich, /Theorem Proving in Lean 4/
-- 27 · Christiansen, /Functional Programming in Lean/
-- 27 · Avigad & Massot, /Mathematics in Lean/
-- 27 · Avigad, Heule & Nawrocki, /Logic and Mechanized Reasoning/, the 15-311 text
-- 27 · Chlipala, /Certified Programming with Dependent Types/ (2013)
-- 27 · Nipkow & Klein, /Concrete Semantics/ (2014; in Isabelle)
-- 28 · Hatcher, /Algebraic Topology/ (2002)
-- 28 · Bos, /Rust Atomics and Locks/ (2023)
-- 29 · Boneh & Shoup, /A Graduate Course in Applied Cryptography/
-- 30 · MacKay, /Information Theory, Inference, and Learning Algorithms/ (2003)
-- 30 · Dwork & Roth, /The Algorithmic Foundations of Differential Privacy/ (2014)
-- 31 · Vershynin, /High-Dimensional Probability/ (2018)
-- 31 · Albarghouthi, /Introduction to Neural Network Verification/ (2021)
-- 31 · Kochenderfer, Katz, Corso & Moss, /Algorithms for Validation/ (2025)
-- 31 · Hardt & Recht, /Patterns, Predictions, and Actions/ (2022)
-- 32 · Leveson, /Engineering a Safer World/ (2011), the 16.863 text
-- 33 · Barfoot, /State Estimation for Robotics/ (2nd ed., 2024)
+- 09 · Shoup, /A Computational Introduction to Number Theory and Algebra/ (2nd ed., 2008)
+- 10 · Cox, Kaashoek & Morris, /xv6: A Simple, Unix-like Teaching Operating System/, the 6.1810 text
+- 13 · Torralba, Isola & Freeman, /Foundations of Computer Vision/ (2024), the 6.8300 text
+- 15 · Nystrom, /Crafting Interpreters/ (2021)
+- 16 · Zeller, Gopinath, Böhme, Fraser & Holler, /The Fuzzing Book/
+- 17 · Møller & Schwartzbach, /Static Program Analysis/
+- 18 · Girard, Lafont & Taylor, /Proofs and Types/ (1989)
+- 18 · Pierce et al., /Software Foundations/, Volumes 1 and 2
+- 19 · Riehl, /Category Theory in Context/ (2016)
+- 21 · Durrett, /Probability: Theory and Examples/ (5th ed., 2019)
+- 22 · Osborne & Rubinstein, /A Course in Game Theory/ (1994)
+- 22 · Lattimore & Szepesvári, /Bandit Algorithms/ (2020)
+- 22 · Sutton & Barto, /Reinforcement Learning: An Introduction/ (2nd ed., 2018)
+- 22 · Jurafsky & Martin, /Speech and Language Processing/ (3rd ed. draft)
+- 22 · Manning, Raghavan & Schütze, /Introduction to Information Retrieval/ (2008)
+- 23 · Abiteboul, Hull & Vianu, /Foundations of Databases/ (1995)
+- 23 · Snodgrass, /Developing Time-Oriented Database Applications in SQL/ (1999)
+- 24 · Åström & Murray, /Feedback Systems: An Introduction for Scientists and Engineers/ (2nd ed., 2021)
+- 24 · Lee & Seshia, /Introduction to Embedded Systems: A Cyber-Physical Systems Approach/ (2nd ed., 2017)
+- 25 · Lamport, /Specifying Systems/ (2002)
+- 26 · Chlipala, /Formal Reasoning About Programs/, the 6.5120 text
+- 26 · Jhala & Vazou, /Refinement Types: A Tutorial/ (2021)
+- 27 · Charguéraud, /Separation Logic Foundations/ (Software Foundations, Volume 6)
+- 27 · Birkedal & Bizjak, /Lecture Notes on Iris: Higher-Order Concurrent Separation Logic/
+- 27 · Jung, /Understanding and Evolving the Rust Programming Language/ (PhD thesis, 2020)
+- 27 · /The Rustonomicon/
+- 28 · Nordström, Petersson & Smith, /Programming in Martin-Löf's Type Theory/ (1990)
+- 28 · The Univalent Foundations Program, /Homotopy Type Theory: Univalent Foundations of Mathematics/ (2013)
+- 28 · Avigad, de Moura, Kong & Ullrich, /Theorem Proving in Lean 4/
+- 28 · Christiansen, /Functional Programming in Lean/
+- 28 · Avigad & Massot, /Mathematics in Lean/
+- 28 · Avigad, Heule & Nawrocki, /Logic and Mechanized Reasoning/, the 15-311 text
+- 28 · Chlipala, /Certified Programming with Dependent Types/ (2013)
+- 28 · Nipkow & Klein, /Concrete Semantics/ (2014; in Isabelle)
+- 29 · Hatcher, /Algebraic Topology/ (2002)
+- 29 · Bos, /Rust Atomics and Locks/ (2023)
+- 30 · Boneh & Shoup, /A Graduate Course in Applied Cryptography/
+- 31 · MacKay, /Information Theory, Inference, and Learning Algorithms/ (2003)
+- 31 · Dwork & Roth, /The Algorithmic Foundations of Differential Privacy/ (2014)
+- 32 · Barfoot, /State Estimation for Robotics/ (2nd ed., 2024)
+- 33 · Vershynin, /High-Dimensional Probability/ (2018)
+- 33 · Albarghouthi, /Introduction to Neural Network Verification/ (2021)
+- 33 · Kochenderfer, Katz, Corso & Moss, /Algorithms for Validation/ (2025)
+- 33 · Hardt & Recht, /Patterns, Predictions, and Actions/ (2022)
+- 34 · Leveson, /Engineering a Safer World/ (2011), the 16.863 text
 
-** To buy or borrow (166)
+** To buy or borrow (169)
 - 01 · Gelfand & Shen, /Algebra/ (1993)
 - 01 · Gelfand & Saul, /Trigonometry/ (2001)
 - 01 · Guttag, /Introduction to Computation and Programming Using Python/ (3rd ed., 2021), the 6.100A text
-- 02 · Hutton, /Programming in Haskell/ (2nd ed., 2016)
-- 02 · Okasaki, /Purely Functional Data Structures/ (1998)
 - 03 · Spivak, /Calculus/ (4th ed., 2008)
 - 03 · Apostol, /Calculus, Volume 1/ (2nd ed., 1967), the text of MIT's former 18.014
 - 03 · Gries, /The Science of Programming/ (1981)
@@ -876,143 +975,148 @@ are missing; 51 of the missing are free online. The number in front of each is i
 - 08 · Pugh, /Real Mathematical Analysis/ (2nd ed., 2015)
 - 08 · Sedgewick & Flajolet, /An Introduction to the Analysis of Algorithms/ (2nd ed., 2013)
 - 08 · Tarjan, /Data Structures and Network Algorithms/ (1983)
-- 09 · Diestel, /Graph Theory/ (5th ed., 2017)
-- 09 · West, /Introduction to Graph Theory/ (2nd ed., 2001)
-- 09 · Bang-Jensen & Gutin, /Digraphs: Theory, Algorithms and Applications/ (2nd ed., 2009)
-- 09 · van Lint & Wilson, /A Course in Combinatorics/ (2nd ed., 2001)
-- 09 · Aho, Lam, Sethi & Ullman, /Compilers: Principles, Techniques, and Tools/ (2nd ed., 2006)
-- 09 · Appel, /Modern Compiler Implementation in ML/ (1998)
-- 09 · Cooper & Torczon, /Engineering a Compiler/ (3rd ed., 2022)
-- 10 · Artin, /Algebra/ (2nd ed., 2011), the 18.701 text
-- 10 · Dummit & Foote, /Abstract Algebra/ (3rd ed., 2004)
-- 10 · Katz & Lindell, /Introduction to Modern Cryptography/ (3rd ed., 2020)
-- 11 · Gallager, /Stochastic Processes: Theory for Applications/ (2013)
-- 11 · Norris, /Markov Chains/ (1997)
-- 11 · Harchol-Balter, /Performance Modeling and Design of Computer Systems/ (2013), the 15-857 text
-- 11 · Saltzer & Kaashoek, /Principles of Computer System Design/ (2009), the 6.1800 text
-- 12 · Trefethen & Bau, /Numerical Linear Algebra/ (1997), the 18.335 text
-- 12 · Golub & Van Loan, /Matrix Computations/ (4th ed., 2013)
-- 12 · Higham, /Accuracy and Stability of Numerical Algorithms/ (2nd ed., 2002)
-- 12 · Hwu, Kirk & El Hajj, /Programming Massively Parallel Processors/ (4th ed., 2022)
-- 12 · Pacheco & Malensek, /An Introduction to Parallel Programming/ (2nd ed., 2021)
-- 12 · Gregg, /Systems Performance/ (2nd ed., 2020)
-- 13 · Bertsimas & Tsitsiklis, /Introduction to Linear Optimization/ (1997), the 6.7210 text
-- 14 · Stein & Shakarchi, /Fourier Analysis: An Introduction/ (2003)
-- 14 · Ahlfors, /Complex Analysis/ (3rd ed., 1979)
-- 14 · Oppenheim & Willsky, /Signals and Systems/ (2nd ed., 1997)
-- 14 · Strauss, /Partial Differential Equations: An Introduction/ (2nd ed., 2008)
-- 14 · Marschner & Shirley, /Fundamentals of Computer Graphics/ (5th ed., 2021)
-- 15 · Casella & Berger, /Statistical Inference/ (2nd ed., 2002)
-- 15 · Wasserman, /All of Statistics/ (2004), the 36-705 text
-- 15 · Cochran, /Sampling Techniques/ (3rd ed., 1977)
-- 15 · Lehmann & Romano, /Testing Statistical Hypotheses/ (4th ed., 2022)
-- 15 · Ammann & Offutt, /Introduction to Software Testing/ (2nd ed., 2016)
-- 15 · Pezzè & Young, /Software Testing and Analysis/ (2008)
-- 15 · Zeller, /Why Programs Fail/ (2nd ed., 2009)
-- 16 · Davey & Priestley, /Introduction to Lattices and Order/ (2nd ed., 2002)
-- 16 · Birkhoff, /Lattice Theory/ (3rd ed., 1967)
-- 16 · Grätzer, /Lattice Theory: Foundation/ (2011)
-- 16 · Gierz, Hofmann, Keimel, Lawson, Mislove & Scott, /Continuous Lattices and Domains/ (2003)
-- 16 · Nielson, Nielson & Hankin, /Principles of Program Analysis/ (1999)
-- 16 · Rival & Yi, /Introduction to Static Analysis: An Abstract Interpretation Perspective/ (2020)
-- 16 · Cousot, /Principles of Abstract Interpretation/ (2021)
-- 17 · Barendregt, /The Lambda Calculus: Its Syntax and Semantics/ (rev. ed., 1984)
-- 17 · Hindley & Seldin, /Lambda-Calculus and Combinators: An Introduction/ (2008)
-- 17 · Sørensen & Urzyczyn, /Lectures on the Curry-Howard Isomorphism/ (2006)
-- 17 · Pierce, /Types and Programming Languages/ (2002)
-- 17 · Harper, /Practical Foundations for Programming Languages/ (2nd ed., 2016), the 15-312 text
-- 17 · Pierce (ed.), /Advanced Topics in Types and Programming Languages/ (2005)
-- 18 · Awodey, /Category Theory/ (2nd ed., 2010), the 80-413 text
-- 18 · Mac Lane, /Categories for the Working Mathematician/ (2nd ed., 1998)
-- 18 · Pierce, /Basic Category Theory for Computer Scientists/ (1991)
-- 18 · Winskel, /The Formal Semantics of Programming Languages/ (1993)
-- 18 · Nielson & Nielson, /Semantics with Applications: An Appetizer/ (2007)
-- 18 · Reynolds, /Theories of Programming Languages/ (1998)
-- 18 · Felleisen, Findler & Flatt, /Semantics Engineering with PLT Redex/ (2009)
-- 19 · Rogers, /Theory of Recursive Functions and Effective Computability/ (1967)
-- 19 · Soare, /Turing Computability: Theory and Applications/ (2016)
-- 19 · Cutland, /Computability: An Introduction to Recursive Function Theory/ (1980)
-- 19 · Boolos, Burgess & Jeffrey, /Computability and Logic/ (5th ed., 2007)
-- 19 · Arora & Barak, /Computational Complexity: A Modern Approach/ (2009)
-- 19 · Papadimitriou, /Computational Complexity/ (1994)
-- 19 · Garey & Johnson, /Computers and Intractability/ (1979)
-- 20 · Folland, /Real Analysis: Modern Techniques and Their Applications/ (2nd ed., 1999)
-- 20 · Williams, /Probability with Martingales/ (1991)
-- 20 · Billingsley, /Probability and Measure/ (anniversary ed., 2012)
-- 20 · Kreyszig, /Introductory Functional Analysis with Applications/ (1978)
-- 20 · Motwani & Raghavan, /Randomized Algorithms/ (1995)
-- 20 · Mitzenmacher & Upfal, /Probability and Computing/ (2nd ed., 2017)
-- 20 · Vazirani, /Approximation Algorithms/ (2001)
-- 20 · Borodin & El-Yaniv, /Online Computation and Competitive Analysis/ (1998)
-- 21 · Bertsekas, /Dynamic Programming and Optimal Control/, Volumes 1 and 2 (4th ed., 2017 and 2012)
-- 21 · Puterman, /Markov Decision Processes/ (1994)
-- 22 · Libkin, /Elements of Finite Model Theory/ (2004)
-- 22 · Immerman, /Descriptive Complexity/ (1999)
-- 22 · Ebbinghaus & Flum, /Finite Model Theory/ (2nd ed., 1999)
-- 22 · Gray & Reuter, /Transaction Processing: Concepts and Techniques/ (1993)
-- 23 · Khalil, /Nonlinear Systems/ (3rd ed., 2002)
-- 23 · Ogata, /Discrete-Time Control Systems/ (2nd ed., 1995)
-- 23 · Hespanha, /Linear Systems Theory/ (2nd ed., 2018)
-- 23 · Strogatz, /Nonlinear Dynamics and Chaos/ (2nd ed., 2015)
-- 23 · LaSalle, /The Stability and Control of Discrete Processes/ (1986)
-- 23 · Platzer, /Logical Foundations of Cyber-Physical Systems/ (2018), the 15-424 text
-- 23 · Buttazzo, /Hard Real-Time Computing Systems/ (3rd ed., 2011)
-- 23 · Burns & Wellings, /Real-Time Systems and Programming Languages/ (4th ed., 2009)
-- 23 · Hellerstein, Diao, Parekh & Tilbury, /Feedback Control of Computing Systems/ (2004)
-- 24 · Blackburn, de Rijke & Venema, /Modal Logic/ (2001)
-- 24 · Demri, Goranko & Lange, /Temporal Logics in Computer Science/ (2016)
-- 24 · Manna & Pnueli, /The Temporal Logic of Reactive and Concurrent Systems: Specification/ (1992)
-- 24 · Grädel, Thomas & Wilke (eds.), /Automata, Logics, and Infinite Games/ (2002)
-- 24 · Baier & Katoen, /Principles of Model Checking/ (2008)
-- 24 · Clarke, Grumberg, Kroening, Peled & Veith, /Model Checking/ (2nd ed., 2018)
-- 24 · Huth & Ryan, /Logic in Computer Science/ (2nd ed., 2004)
-- 24 · Bartocci & Falcone (eds.), /Lectures on Runtime Verification/ (2018)
-- 25 · Hodges, /A Shorter Model Theory/ (1997)
-- 25 · Marker, /Model Theory: An Introduction/ (2002)
-- 25 · Harrison, /Handbook of Practical Logic and Automated Reasoning/ (2009)
-- 25 · Apt, de Boer & Olderog, /Verification of Sequential and Concurrent Programs/ (3rd ed., 2009)
-- 25 · Dijkstra, /A Discipline of Programming/ (1976)
-- 25 · Bradley & Manna, /The Calculus of Computation/ (2007)
-- 25 · Kroening & Strichman, /Decision Procedures: An Algorithmic Point of View/ (2nd ed., 2016)
-- 25 · Back & von Wright, /Refinement Calculus: A Systematic Introduction/ (1998)
-- 26 · Troelstra & Schwichtenberg, /Basic Proof Theory/ (2nd ed., 2000)
-- 26 · Troelstra, /Lectures on Linear Logic/ (1992)
-- 26 · Negri & von Plato, /Structural Proof Theory/ (2001)
-- 26 · Restall, /An Introduction to Substructural Logics/ (2000)
-- 26 · Pym, /The Semantics and Proof Theory of the Logic of Bunched Implications/ (2002)
-- 26 · Gjengset, /Rust for Rustaceans/ (2021)
-- 27 · Nederpelt & Geuvers, /Type Theory and Formal Proof: An Introduction/ (2014)
-- 27 · Bertot & Castéran, /Interactive Theorem Proving and Program Development: Coq'Art/ (2004)
-- 28 · Munkres, /Topology/ (2nd ed., 2000), the 18.901 text
-- 28 · Vickers, /Topology via Logic/ (1989)
-- 28 · Herlihy, Kozlov & Rajsbaum, /Distributed Computing Through Combinatorial Topology/ (2013)
-- 28 · Cachin, Guerraoui & Rodrigues, /Introduction to Reliable and Secure Distributed Programming/ (2nd ed., 2011)
-- 28 · Milner, /Communication and Concurrency/ (1989)
-- 29 · Silverman, /The Arithmetic of Elliptic Curves/ (2nd ed., 2009)
-- 29 · Washington, /Elliptic Curves: Number Theory and Cryptography/ (2nd ed., 2008)
-- 29 · Hoffstein, Pipher & Silverman, /An Introduction to Mathematical Cryptography/ (2nd ed., 2014)
-- 29 · Micciancio & Goldwasser, /Complexity of Lattice Problems: A Cryptographic Perspective/ (2002)
-- 29 · Goldreich, /Foundations of Cryptography/, Volumes 1 and 2 (2001, 2004)
-- 29 · Bernstein, Buchmann & Dahmen (eds.), /Post-Quantum Cryptography/ (2009)
-- 30 · Cover & Thomas, /Elements of Information Theory/ (2nd ed., 2006)
-- 30 · Polyanskiy & Wu, /Information Theory: From Coding to Learning/ (2025), the 6.7480 text
-- 30 · Bishop, /Computer Security: Art and Science/ (2nd ed., 2018)
-- 30 · Alvim, Chatzikokolakis, McIver, Morgan, Palamidessi & Smith, /The Science of Quantitative Information Flow/ (2020)
-- 31 · Boucheron, Lugosi & Massart, /Concentration Inequalities/ (2013)
-- 31 · Wainwright, /High-Dimensional Statistics: A Non-Asymptotic Viewpoint/ (2019)
-- 31 · Vovk, Gammerman & Shafer, /Algorithmic Learning in a Random World/ (2nd ed., 2022)
-- 31 · Koopman, /How Safe Is Safe Enough?/ (2022)
-- 32 · Rausand, Barros & Høyland, /System Reliability Theory/ (3rd ed., 2020)
-- 32 · Trivedi, /Probability and Statistics with Reliability, Queueing, and Computer Science Applications/ (2nd ed., 2016)
-- 32 · Barlow & Proschan, /Mathematical Theory of Reliability/ (1965)
-- 32 · Bedford & Cooke, /Probabilistic Risk Analysis: Foundations and Methods/ (2001)
-- 32 · Koopman, /Better Embedded System Software/ (2nd ed., 2021), the text of CMU's former 18-642
-- 32 · Rierson, /Developing Safety-Critical Software: A Practical Guide for Aviation Software and DO-178C Compliance/ (2013)
-- 32 · Knight, /Fundamentals of Dependable Computing for Software Engineers/ (2012)
-- 32 · McCormick & Chapin, /Building High Integrity Applications with SPARK/ (2015)
-- 33 · do Carmo, /Differential Geometry of Curves and Surfaces/ (2nd ed., 2016)
-- 33 · Lee, /Introduction to Smooth Manifolds/ (2nd ed., 2012)
-- 33 · Stillwell, /Naive Lie Theory/ (2008)
-- 33 · Hartley & Zisserman, /Multiple View Geometry in Computer Vision/ (2nd ed., 2004)
-- 33 · Ma, Soatto, Košecká & Sastry, /An Invitation to 3-D Vision/ (2004)
-- 33 · Akenine-Möller, Haines & Hoffman, /Real-Time Rendering/ (4th ed., 2018)
+- 09 · Niven, Zuckerman & Montgomery, /An Introduction to the Theory of Numbers/ (5th ed., 1991)
+- 09 · Ireland & Rosen, /A Classical Introduction to Modern Number Theory/ (2nd ed., 1990)
+- 09 · Katz & Lindell, /Introduction to Modern Cryptography/ (3rd ed., 2020)
+- 10 · Gallager, /Stochastic Processes: Theory for Applications/ (2013)
+- 10 · Norris, /Markov Chains/ (1997)
+- 10 · Harchol-Balter, /Performance Modeling and Design of Computer Systems/ (2013), the 15-857 text
+- 10 · Saltzer & Kaashoek, /Principles of Computer System Design/ (2009), the 6.1800 text
+- 11 · Trefethen & Bau, /Numerical Linear Algebra/ (1997), the 18.335 text
+- 11 · Golub & Van Loan, /Matrix Computations/ (4th ed., 2013)
+- 11 · Higham, /Accuracy and Stability of Numerical Algorithms/ (2nd ed., 2002)
+- 11 · Hwu, Kirk & El Hajj, /Programming Massively Parallel Processors/ (4th ed., 2022)
+- 11 · Pacheco & Malensek, /An Introduction to Parallel Programming/ (2nd ed., 2021)
+- 11 · Gregg, /Systems Performance/ (2nd ed., 2020)
+- 12 · Bertsimas & Tsitsiklis, /Introduction to Linear Optimization/ (1997), the 6.7210 text
+- 13 · Stein & Shakarchi, /Fourier Analysis: An Introduction/ (2003)
+- 13 · Ahlfors, /Complex Analysis/ (3rd ed., 1979)
+- 13 · Oppenheim & Willsky, /Signals and Systems/ (2nd ed., 1997)
+- 13 · Strauss, /Partial Differential Equations: An Introduction/ (2nd ed., 2008)
+- 13 · Marschner & Shirley, /Fundamentals of Computer Graphics/ (5th ed., 2021)
+- 14 · Artin, /Algebra/ (2nd ed., 2011), the 18.701 text
+- 14 · Dummit & Foote, /Abstract Algebra/ (3rd ed., 2004)
+- 14 · Hutton, /Programming in Haskell/ (2nd ed., 2016)
+- 14 · Bird, /Thinking Functionally with Haskell/ (2014)
+- 14 · Okasaki, /Purely Functional Data Structures/ (1998)
+- 15 · Diestel, /Graph Theory/ (5th ed., 2017)
+- 15 · West, /Introduction to Graph Theory/ (2nd ed., 2001)
+- 15 · Bang-Jensen & Gutin, /Digraphs: Theory, Algorithms and Applications/ (2nd ed., 2009)
+- 15 · van Lint & Wilson, /A Course in Combinatorics/ (2nd ed., 2001)
+- 15 · Aho, Lam, Sethi & Ullman, /Compilers: Principles, Techniques, and Tools/ (2nd ed., 2006)
+- 15 · Appel, /Modern Compiler Implementation in ML/ (1998)
+- 15 · Cooper & Torczon, /Engineering a Compiler/ (3rd ed., 2022)
+- 16 · Casella & Berger, /Statistical Inference/ (2nd ed., 2002)
+- 16 · Wasserman, /All of Statistics/ (2004), the 36-705 text
+- 16 · Cochran, /Sampling Techniques/ (3rd ed., 1977)
+- 16 · Lehmann & Romano, /Testing Statistical Hypotheses/ (4th ed., 2022)
+- 16 · Ammann & Offutt, /Introduction to Software Testing/ (2nd ed., 2016)
+- 16 · Pezzè & Young, /Software Testing and Analysis/ (2008)
+- 16 · Zeller, /Why Programs Fail/ (2nd ed., 2009)
+- 17 · Davey & Priestley, /Introduction to Lattices and Order/ (2nd ed., 2002)
+- 17 · Birkhoff, /Lattice Theory/ (3rd ed., 1967)
+- 17 · Grätzer, /Lattice Theory: Foundation/ (2011)
+- 17 · Gierz, Hofmann, Keimel, Lawson, Mislove & Scott, /Continuous Lattices and Domains/ (2003)
+- 17 · Nielson, Nielson & Hankin, /Principles of Program Analysis/ (1999)
+- 17 · Rival & Yi, /Introduction to Static Analysis: An Abstract Interpretation Perspective/ (2020)
+- 17 · Cousot, /Principles of Abstract Interpretation/ (2021)
+- 18 · Barendregt, /The Lambda Calculus: Its Syntax and Semantics/ (rev. ed., 1984)
+- 18 · Hindley & Seldin, /Lambda-Calculus and Combinators: An Introduction/ (2008)
+- 18 · Sørensen & Urzyczyn, /Lectures on the Curry-Howard Isomorphism/ (2006)
+- 18 · Pierce, /Types and Programming Languages/ (2002)
+- 18 · Harper, /Practical Foundations for Programming Languages/ (2nd ed., 2016), the 15-312 text
+- 18 · Pierce (ed.), /Advanced Topics in Types and Programming Languages/ (2005)
+- 19 · Awodey, /Category Theory/ (2nd ed., 2010), the 80-413 text
+- 19 · Mac Lane, /Categories for the Working Mathematician/ (2nd ed., 1998)
+- 19 · Pierce, /Basic Category Theory for Computer Scientists/ (1991)
+- 19 · Winskel, /The Formal Semantics of Programming Languages/ (1993)
+- 19 · Nielson & Nielson, /Semantics with Applications: An Appetizer/ (2007)
+- 19 · Reynolds, /Theories of Programming Languages/ (1998)
+- 19 · Felleisen, Findler & Flatt, /Semantics Engineering with PLT Redex/ (2009)
+- 20 · Rogers, /Theory of Recursive Functions and Effective Computability/ (1967)
+- 20 · Soare, /Turing Computability: Theory and Applications/ (2016)
+- 20 · Cutland, /Computability: An Introduction to Recursive Function Theory/ (1980)
+- 20 · Boolos, Burgess & Jeffrey, /Computability and Logic/ (5th ed., 2007)
+- 20 · Arora & Barak, /Computational Complexity: A Modern Approach/ (2009)
+- 20 · Papadimitriou, /Computational Complexity/ (1994)
+- 20 · Garey & Johnson, /Computers and Intractability/ (1979)
+- 21 · Folland, /Real Analysis: Modern Techniques and Their Applications/ (2nd ed., 1999)
+- 21 · Williams, /Probability with Martingales/ (1991)
+- 21 · Billingsley, /Probability and Measure/ (anniversary ed., 2012)
+- 21 · Kreyszig, /Introductory Functional Analysis with Applications/ (1978)
+- 21 · Motwani & Raghavan, /Randomized Algorithms/ (1995)
+- 21 · Mitzenmacher & Upfal, /Probability and Computing/ (2nd ed., 2017)
+- 21 · Vazirani, /Approximation Algorithms/ (2001)
+- 21 · Borodin & El-Yaniv, /Online Computation and Competitive Analysis/ (1998)
+- 22 · Bertsekas, /Dynamic Programming and Optimal Control/, Volumes 1 and 2 (4th ed., 2017 and 2012)
+- 22 · Puterman, /Markov Decision Processes/ (1994)
+- 23 · Libkin, /Elements of Finite Model Theory/ (2004)
+- 23 · Immerman, /Descriptive Complexity/ (1999)
+- 23 · Ebbinghaus & Flum, /Finite Model Theory/ (2nd ed., 1999)
+- 23 · Gray & Reuter, /Transaction Processing: Concepts and Techniques/ (1993)
+- 24 · Khalil, /Nonlinear Systems/ (3rd ed., 2002)
+- 24 · Ogata, /Discrete-Time Control Systems/ (2nd ed., 1995)
+- 24 · Hespanha, /Linear Systems Theory/ (2nd ed., 2018)
+- 24 · Strogatz, /Nonlinear Dynamics and Chaos/ (2nd ed., 2015)
+- 24 · LaSalle, /The Stability and Control of Discrete Processes/ (1986)
+- 24 · Platzer, /Logical Foundations of Cyber-Physical Systems/ (2018), the 15-424 text
+- 24 · Buttazzo, /Hard Real-Time Computing Systems/ (3rd ed., 2011)
+- 24 · Burns & Wellings, /Real-Time Systems and Programming Languages/ (4th ed., 2009)
+- 24 · Hellerstein, Diao, Parekh & Tilbury, /Feedback Control of Computing Systems/ (2004)
+- 25 · Blackburn, de Rijke & Venema, /Modal Logic/ (2001)
+- 25 · Demri, Goranko & Lange, /Temporal Logics in Computer Science/ (2016)
+- 25 · Manna & Pnueli, /The Temporal Logic of Reactive and Concurrent Systems: Specification/ (1992)
+- 25 · Grädel, Thomas & Wilke (eds.), /Automata, Logics, and Infinite Games/ (2002)
+- 25 · Baier & Katoen, /Principles of Model Checking/ (2008)
+- 25 · Clarke, Grumberg, Kroening, Peled & Veith, /Model Checking/ (2nd ed., 2018)
+- 25 · Huth & Ryan, /Logic in Computer Science/ (2nd ed., 2004)
+- 25 · Bartocci & Falcone (eds.), /Lectures on Runtime Verification/ (2018)
+- 26 · Hodges, /A Shorter Model Theory/ (1997)
+- 26 · Marker, /Model Theory: An Introduction/ (2002)
+- 26 · Harrison, /Handbook of Practical Logic and Automated Reasoning/ (2009)
+- 26 · Apt, de Boer & Olderog, /Verification of Sequential and Concurrent Programs/ (3rd ed., 2009)
+- 26 · Dijkstra, /A Discipline of Programming/ (1976)
+- 26 · Bradley & Manna, /The Calculus of Computation/ (2007)
+- 26 · Kroening & Strichman, /Decision Procedures: An Algorithmic Point of View/ (2nd ed., 2016)
+- 26 · Back & von Wright, /Refinement Calculus: A Systematic Introduction/ (1998)
+- 27 · Troelstra & Schwichtenberg, /Basic Proof Theory/ (2nd ed., 2000)
+- 27 · Troelstra, /Lectures on Linear Logic/ (1992)
+- 27 · Negri & von Plato, /Structural Proof Theory/ (2001)
+- 27 · Restall, /An Introduction to Substructural Logics/ (2000)
+- 27 · Pym, /The Semantics and Proof Theory of the Logic of Bunched Implications/ (2002)
+- 27 · Gjengset, /Rust for Rustaceans/ (2021)
+- 28 · Nederpelt & Geuvers, /Type Theory and Formal Proof: An Introduction/ (2014)
+- 28 · Bertot & Castéran, /Interactive Theorem Proving and Program Development: Coq'Art/ (2004)
+- 29 · Munkres, /Topology/ (2nd ed., 2000), the 18.901 text
+- 29 · Vickers, /Topology via Logic/ (1989)
+- 29 · Herlihy, Kozlov & Rajsbaum, /Distributed Computing Through Combinatorial Topology/ (2013)
+- 29 · Cachin, Guerraoui & Rodrigues, /Introduction to Reliable and Secure Distributed Programming/ (2nd ed., 2011)
+- 29 · Milner, /Communication and Concurrency/ (1989)
+- 30 · Silverman, /The Arithmetic of Elliptic Curves/ (2nd ed., 2009)
+- 30 · Washington, /Elliptic Curves: Number Theory and Cryptography/ (2nd ed., 2008)
+- 30 · Hoffstein, Pipher & Silverman, /An Introduction to Mathematical Cryptography/ (2nd ed., 2014)
+- 30 · Micciancio & Goldwasser, /Complexity of Lattice Problems: A Cryptographic Perspective/ (2002)
+- 30 · Goldreich, /Foundations of Cryptography/, Volumes 1 and 2 (2001, 2004)
+- 30 · Bernstein, Buchmann & Dahmen (eds.), /Post-Quantum Cryptography/ (2009)
+- 31 · Cover & Thomas, /Elements of Information Theory/ (2nd ed., 2006)
+- 31 · Polyanskiy & Wu, /Information Theory: From Coding to Learning/ (2025), the 6.7480 text
+- 31 · Bishop, /Computer Security: Art and Science/ (2nd ed., 2018)
+- 31 · Alvim, Chatzikokolakis, McIver, Morgan, Palamidessi & Smith, /The Science of Quantitative Information Flow/ (2020)
+- 32 · do Carmo, /Differential Geometry of Curves and Surfaces/ (2nd ed., 2016)
+- 32 · Lee, /Introduction to Smooth Manifolds/ (2nd ed., 2012)
+- 32 · Stillwell, /Naive Lie Theory/ (2008)
+- 32 · Hartley & Zisserman, /Multiple View Geometry in Computer Vision/ (2nd ed., 2004)
+- 32 · Ma, Soatto, Košecká & Sastry, /An Invitation to 3-D Vision/ (2004)
+- 32 · Akenine-Möller, Haines & Hoffman, /Real-Time Rendering/ (4th ed., 2018)
+- 33 · Boucheron, Lugosi & Massart, /Concentration Inequalities/ (2013)
+- 33 · Wainwright, /High-Dimensional Statistics: A Non-Asymptotic Viewpoint/ (2019)
+- 33 · Vovk, Gammerman & Shafer, /Algorithmic Learning in a Random World/ (2nd ed., 2022)
+- 33 · Koopman, /How Safe Is Safe Enough?/ (2022)
+- 34 · Rausand, Barros & Høyland, /System Reliability Theory/ (3rd ed., 2020)
+- 34 · Trivedi, /Probability and Statistics with Reliability, Queueing, and Computer Science Applications/ (2nd ed., 2016)
+- 34 · Barlow & Proschan, /Mathematical Theory of Reliability/ (1965)
+- 34 · Bedford & Cooke, /Probabilistic Risk Analysis: Foundations and Methods/ (2001)
+- 34 · Koopman, /Better Embedded System Software/ (2nd ed., 2021), the text of CMU's former 18-642
+- 34 · Rierson, /Developing Safety-Critical Software: A Practical Guide for Aviation Software and DO-178C Compliance/ (2013)
+- 34 · Knight, /Fundamentals of Dependable Computing for Software Engineers/ (2012)
+- 34 · McCormick & Chapin, /Building High Integrity Applications with SPARK/ (2015)
