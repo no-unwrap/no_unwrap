@@ -4,8 +4,8 @@
 #+STARTUP: overview
 #+BIBLIOGRAPHY: ~/Documents/research/bibliography/references.bib
 
-One mathematics subject and one computer science subject at a time, from the first
-semester of an undergraduate degree to doctoral level. Drafted 2026-12-11.
+If I were starting undergrad again today, what would I study side by side? I'd start
+with Serge Lang's /Basic Mathematics/ and a Python prompt. Drafted 2026-12-11.
 
 * How to read this
 
@@ -27,23 +27,30 @@ semester of an undergraduate degree to doctoral level. Drafted 2026-12-11.
 
 * Trajectory
 
-The README's aim is to be trusted with three things that are usually held by different
-people: the models, the low-level systems they run on, and the assurance that they work
-correctly. The order of the pairings follows from that.
+In pairing 3 I write a program in C. In pairing 4 I put the same code next to the
+x86-64 and ARM64 assembly the compiler produced. Did that loop I spent so much time
+on even make it into the binary?
 
-- Phase I rebuilds the common foundation in Python, C and C++: programs, machines and
-  proofs.
-- Phase II goes down before it goes up. Security, operating systems and the GPU come first,
-  then machine learning and vision, then the first tools of assurance. Rust enters in
-  pairing 9, as the answer to the bugs exploited there.
-- Phase III is the theory under the assurance, with control and learned agents beside it.
-- Phase IV is the assurance itself. It ends where the three meet: learned components that
-  can be assured (33), and the certification of the systems they enter (34).
+I want to understand how a learned model works, trace the code that runs it down to
+the hardware and verify that the whole system behaves as intended. Those three goals
+from the [[file:README.org][README]] set the order here.
 
-Two threads run through all four phases. The memory-safety bug is met at the machine level
-(4), exploited (9), caught at run time (16), ruled out by types and ownership (18, 27) and
-proved absent (26). And the work moves from tested to verified: testing (16), analysis
-(17), model checking (25), proof (26, 28).
+- Phase I covers proofs, programming in Python, C and C++, and the machines that run
+  the code.
+- Phase II starts with security, operating systems and the GPU, then moves into machine
+  learning, vision and the first tools of assurance. Rust enters in pairing 9 to address
+  the bugs exploited there.
+- Phase III gets into what I can prove about programs and where the limits are. I study
+  control theory and learned agents alongside that work.
+- Phase IV brings the three together. It ends with assurance of learned components (33)
+  and certification of the systems they enter (34).
+
+I keep coming back to memory safety. I see what a bug looks like on the machine (4),
+exploit it (9), catch it at run time (16) and use types and ownership to rule it out
+(18, 27). In pairing 26 I have to prove it's gone.
+
+The other question I keep asking is how much I know after the tests pass (16). I take
+that question into program analysis (17), model checking (25) and proof (26, 28).
 
 | Strand            | Phase II      | Phase III      | Phase IV   |
 |-------------------+---------------+----------------+------------|

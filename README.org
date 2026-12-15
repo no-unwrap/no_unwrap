@@ -4,45 +4,50 @@
 
 No shortcuts. No one-week mastery hacks. No panics.
 
-Technical skills atrophy when you live in high-level abstractions, and a PhD keeps you
-there. It makes you very good at one narrow thing while the fundamentals around it fade.
-This is common across STEM. Many fourth-year students in computer science, physics or
-mathematics would struggle with a first-year problem set outside their area, and few say so
-out loud.
+I'm working on a PhD in computer science, and I'm back to doing fractions.
 
-Getting it back from first principles takes years of slow, unglamorous work. It also takes
-sleep, diet, discipline and a schedule that holds, and for me weightlifting and indoor
-rowing. This repo and the [[https://www.youtube.com/@no_unwrap][@no_unwrap]] YouTube channel
-are an unscripted record of that time sink as it actually happens. My research and
-publications are on [[https://no-unwrap.github.io][my website]].
+My research has made me pretty good at solving a narrow set of problems. I've also
+gotten pretty good at working around the things I've forgotten. Stack enough
+workarounds on top of old assumptions and "that's how I've always done it" starts to
+sound like a reason.
+
+So I'm taking it down to the studs and building it back up. I'm doing the proofs by
+hand and tracing my code down to bare metal. If I were starting today, what would I
+build differently?
+
+This repo and the [[https://www.youtube.com/@no_unwrap][@no_unwrap]] YouTube channel
+are the unscripted record of that work. My research and publications are on
+[[https://no-unwrap.github.io][my website]].
 
 ** Mission
 
-Learned components are entering safety-critical systems. The models, the low-level systems
-they run on, and the assurance that they work correctly are usually held by different
-people. I want to be an engineer who can be trusted with all three, building systems that
-are verified rather than tested. This archive is the lifelong record of getting there.
-Tutorials compress forty frustrating hours into twelve minutes. This keeps the hours in. If
-you are starting over on fundamentals too, put it on while you study or train.
+Learned components are making their way into safety-critical systems. Building the model,
+writing the low-level software it runs on and verifying that the whole system works
+correctly usually fall to different people. I want to be an engineer you can trust with
+all three.
+
+That'll take years. I'm working through the [[file:curriculum.org][curriculum]] one math
+subject and one computer science subject at a time, from basic algebra and Python to
+formal verification and the safety of systems that use learned models.
 
 ** Themes
 
-None of these can be finished. You only get better at them, and I like that about them.
-This is the endless pursuit of mastery, and the joy of the craft.
+I like that I could spend a lifetime getting better at any one of these.
 
 - *Discipline and Training.* Sleep, diet, and a schedule that holds, anchored by
   weightlifting and steady-state Concept2 rowing. The rest of the list depends on them.
-- *Mathematics.* Starting over at Serge Lang's /Basic Mathematics/, fractions included:
-  arithmetic, algebra, geometry and trigonometry, rebuilt with full proofs. Then calculus,
-  linear algebra, probability, information theory, order and lattice theory, graph theory,
-  computability and complexity, control theory, and so on.
-- *Physics and Astronomy.* Starting over at Newton's laws, free-body diagrams included:
-  kinematics, forces, energy and momentum, rebuilt with full derivations. Then Lagrangian
-  and Hamiltonian mechanics, electromagnetism, thermodynamics, special and general
-  relativity, orbital mechanics, astrophysics, cosmology, and so on.
-- *Systems and GPU Compute.* The languages where the machine is still visible: Rust, Zig,
-  C, C++ and Ada. Ownership, type-level invariants, allocator discipline, concurrency and
-  explicit error handling. On the GPU, CUDA, Vulkan and GLSL.
+- *Mathematics.* I'm working through Serge Lang's /Basic Mathematics/ and proving the
+  rules I've used for years in arithmetic, algebra, geometry and trigonometry. Then
+  calculus, linear algebra, probability, information theory, order and lattice theory,
+  graph theory, computability and complexity, control theory, and so on.
+- *Physics and Astronomy.* Back to Newton's laws and a blank sheet of paper. I draw the
+  free-body diagrams and work through the derivations for kinematics, forces, energy
+  and momentum. Then Lagrangian and Hamiltonian mechanics, electromagnetism,
+  thermodynamics, special and general relativity, orbital mechanics, astrophysics,
+  cosmology, and so on.
+- *Systems and GPU Compute.* Rust, Zig, C, C++ and Ada keep the machine in view.
+  Ownership, type-level invariants, allocator discipline, concurrency and explicit
+  error handling. On the GPU, CUDA, Vulkan and GLSL.
 - *Spatial Computing.* Software that has to understand the room it runs in. AR/XR on
   visionOS with ARKit, RealityKit and Metal, and the perception underneath it.
 - *Security and Low-Level Exploitation.* Reading what the compiler actually emitted.
@@ -53,29 +58,30 @@ This is the endless pursuit of mastery, and the joy of the craft.
   effect tracking, algebraic data types and totality checking. Lean 4, Verus and TLA+.
   Hoare, separation, linear and temporal logic, operational semantics, abstract
   interpretation, and so on.
-- *High-Assurance Software.* Every way I can find to catch a bug before it reaches a
-  person: static analysis, model checking, deductive verification, fuzzing, sanitizers, and
-  property-based and mutation testing.
+- *High-Assurance Software.* I want to catch bugs before they reach a person. That means
+  static analysis, model checking, deductive verification, fuzzing, sanitizers,
+  property-based testing and mutation testing.
 - *Research and Tooling.* Computer vision, machine learning and deep learning, and
   benchmarking the ways models fail. LeetCode and interview practice, because a whiteboard
   is its own skill. NixOS, Neovim, Doom Emacs and Org-roam, because the tools should get out
   of the way.
-- *Entrepreneurship.* Building a company and a brand from nothing, learned the same way as
-  everything else here: slowly, and by doing it.
+- *Entrepreneurship.* Building a company and a brand from scratch, learning as I go.
 
 ** Format
 
-The videos are long because the days are. Most days run in the same order: wake up, row 15
-to 30 kilometers, lift weights, then study. The camera follows that order with very little
-cut. Nothing is scripted. If a proof fails for forty minutes, the forty minutes stay in.
+The videos are long because the days are. Most days I wake up, row 15 to 30 kilometers,
+lift weights, then sit down to study. The camera follows along. If I spend forty minutes
+on a proof that goes nowhere, the forty minutes stay in.
+
+If you're working through some of this yourself, put a session on while you study or
+train. I'll keep you company.
 
 ** Season One — PhD Recomp
 
-Recomp is borrowed from training, where it means losing fat and building muscle at the same
-time. Here it means stripping away the atrophy and rebuilding my mathematics and low-level
-systems foundation while the PhD keeps moving, ahead of my dissertation defense in computer
-science. I approach it the same way: steady volume, gradual increases in difficulty, and the
-failed attempts left in.
+I borrowed "recomp" from training, where it means losing fat and building muscle at the
+same time. I'm relearning math and low-level systems while I work toward my dissertation
+defense. I approach my studies the way I train, keeping the volume steady and adding
+difficulty a little at a time. The failed attempts count too.
 
 ** Season Two
 
